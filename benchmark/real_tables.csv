@@ -1,0 +1,859 @@
+package,item,title,rows,verdict,signs,linked
+admiral,admiral_adlb,Lab Analysis Dataset,330,No sign found,,0.772
+admiral,admiral_adsl,Subject Level Analysis Dataset,306,No sign found,,0.275
+AER,Affairs,Fair's Extramarital Affairs Data,601,No sign found,,0.4444
+AER,CASchools,California Test Score Data,420,No sign found,,0.6182
+AER,CollegeDistance,College Distance Data,4739,No sign found,Endless decimals,0.6154
+AER,CPS1985,Determinants of Wages Data (CPS 1985),534,No sign found,,0.3273
+AER,CPS1988,Determinants of Wages Data (CPS 1988),28155,No sign found,,0.6667
+AER,CPSSW8,Stock and Watson CPS Data Sets,61395,No sign found,,0.3
+AER,CPSSW9204,Stock and Watson CPS Data Sets,15588,No sign found,,0.6
+AER,CPSSW9298,Stock and Watson CPS Data Sets,13501,No sign found,,0.5
+AER,CreditCard,Expenditure and Default Data,1319,No sign found,,0.5636
+AER,DoctorVisits,Australian Health Service Utilization Data,5190,No sign found,,0.7455
+AER,EquationCitations,Number of Equations and Citations for Evolutionary Biology Publications,649,No sign found,,0.6364
+AER,Fatalities,US Traffic Fatalities,336,No sign found,Equal groups,0.7339
+AER,Fertility,Fertility and Women's Labor Supply,254654,No sign found,Copied rows,0.25
+AER,Fertility2,Fertility and Women's Labor Supply,30000,No sign found,Copied rows,0.2143
+AER,GSOEP9402,German Socio-Economic Panel 1994-2002,675,No sign found,,0.3333
+AER,GSS7402,US General Social Survey 1974-2002,9120,No sign found,,0.75
+AER,Guns,"More Guns, Less Crime?",1173,No sign found,,0.9394
+AER,HealthInsurance,Medical Expenditure Panel Survey Data,8802,No sign found,,0.3818
+AER,HMDA,Home Mortgage Disclosure Act Data,2380,No sign found,,0.5275
+AER,HousePrices,"House Prices in the City of Windsor, Canada",546,No sign found,,0.5303
+AER,Medicaid1986,Medicaid Utilization Data,996,No sign found,,0.3956
+AER,Municipalities,Municipal Expenditure Data,2385,No sign found,Endless decimals,0.9
+AER,NMES1988,Demand for Medical Care in NMES 1988,4406,No sign found,,0.5098
+AER,OECDGas,Gasoline Consumption Data,342,No sign found,Endless decimals,1.0
+AER,PhDPublications,Doctoral Publications,915,No sign found,,0.3333
+AER,PSID1976,Labor Force Participation Data,753,No sign found,,0.5
+AER,PSID1982,PSID Earnings Data 1982,595,No sign found,,0.5
+AER,PSID7682,PSID Earnings Panel Data (1976-1982),4165,No sign found,,0.7143
+AER,RecreationDemand,Recreation Demand Data,659,No sign found,,0.4643
+AER,ResumeNames,Are Emily and Greg More Employable Than Lakisha and Jamal?,4870,No sign found,,0.51
+AER,SmokeBan,Do Workplace Smoking Bans Reduce Smoking?,10000,No sign found,,0.4762
+AER,STAR,Project STAR: Student-Teacher Achievement Ratio,11598,No sign found,,0.5825
+AER,SwissLabor,Swiss Labor Market Participation Data,872,No sign found,,0.7619
+AER,TeachingRatings,Impact of Beauty on Instructor's Teaching Ratings,463,No sign found,,0.697
+AER,TravelMode,Travel Mode Choice Data,840,No sign found,,0.6944
+AER,USSeatBelts,Effects of Mandatory Seat Belt Laws in the US,765,No sign found,Endless decimals,0.9167
+agridat,alwan.lamb,"For the 34 sheep sires, the number of lambs in each of 5 foot shape classes.",340,No sign found,Equal groups,0.5
+agridat,ars.earlywhitecorn96,Multi-environment trial of early white food corn,540,No sign found,,1.0
+agridat,australia.soybean,Multi-environment trial of soybean in Australia,464,No sign found,Equal groups,0.9444
+agridat,bailey.cotton.uniformity,Uniformity trial of cotton in Egypt,794,No sign found,,0.7
+agridat,barrero.maize,Multi-environment trial of maize in Texas.,14568,No sign found,,0.8
+agridat,beall.webworms,"Counts of webworms in a beet field, with insecticide treatments.",1300,No sign found,Equal groups,0.6667
+agridat,belamkar.augmented,Multi-environment trial of wheat with Augmented design,2700,No sign found,,0.5357
+agridat,besag.met,"Multi-environment trial of corn, incomplete-block design",1188,No sign found,Equal groups,0.3333
+agridat,bose.multi.uniformity,"Uniformity trials of barley, wheat, lentils",1170,No sign found,,0.5
+agridat,bradley.multi.uniformity,Uniformity trial of 4 crops on the same land,440,No sign found,,0.6
+agridat,buntaran.wheat,Multi-environment trial of wheat in Sweden in 2016.,1069,No sign found,,0.1667
+agridat,byers.apple,Diameters of apples,480,No sign found,,0.6667
+agridat,caribbean.maize,Multi-environment trial of maize with fertilization,612,No sign found,,0.3571
+agridat,chakravertti.factorial,"Factorial experiment of rice, 3x5x3x3",405,No sign found,Equal groups,0.2381
+agridat,cleveland.soil,Soil resistivity in a field,8641,No sign found,,0.9
+agridat,cullis.earlygen,Early generation variety trial in wheat,670,No sign found,,0.7
+agridat,davidian.soybean,Growth of soybean varieties in 3 years,412,No sign found,,0.1667
+agridat,diggle.cow,Bodyweight of cows in a 2-by-2 factorial experiment,598,No sign found,,0.5
+agridat,durban.rowcol,"Row-column experiment of spring barley, many varieties",544,No sign found,,0.5
+agridat,durban.splitplot,Split-plot experiment of barley with fungicide treatments,560,No sign found,Equal groups,0.6
+agridat,edwards.oats,"Multi-environment trial of oats in United States, 5 locations, 7 years.",3694,No sign found,,0.6667
+agridat,garber.multi.uniformity,Uniformity trials of oat hay and wheat grain,3060,No sign found,,0.8
+agridat,gartner.corn,Yield monitor data from a corn field in Minnesota,4949,No sign found,,0.9333
+agridat,gauch.soy,"Multi-environment trial of soybeans in New York, 1977 to 1988",1454,No sign found,,0.4
+agridat,george.wheat,Multi-location/year breeding trial in California,13996,No sign found,,0.6
+agridat,gilmour.serpentine,Wheat yield in South Australia with serpentine row/col effects,330,No sign found,,0.5
+agridat,gumpertz.pepper,Phytophtera disease incidence in a pepper field,800,No sign found,,0.6
+agridat,hansen.multi.uniformity,Multi-year uniformity trial in Denmark,662,No sign found,,0.7333
+agridat,harris.multi.uniformity,"Uniformity trials with multiple crops, 15 years on the same land",1058,No sign found,,0.4
+agridat,harris.wateruse,Water use by horticultural trees,1040,No sign found,,0.5
+agridat,heady.fertilizer,"Yield of corn, alfalfa, clover with two fertilizers",648,No sign found,Equal groups,0.4667
+agridat,ilri.sheep,Birth weight and weaning weight of Dorper x Red Maasi lambs,882,No sign found,,0.6909
+agridat,immer.sugarbeet.uniformity,"Uniformity trial of sugarbeets, measurements of yield, sugar, purity",1200,No sign found,,0.5385
+agridat,keen.potatodamage,Damage to potato tubers from lifting rods.,1152,No sign found,Equal groups,0.2667
+agridat,kirk.potato,"Variety trial of potatoes, highly replicated",380,No sign found,,0.6667
+agridat,lander.multi.uniformity,"Uniformity trials of wheat and chari, 4 years on the same land.",780,No sign found,,0.5
+agridat,lasrosas.corn,Yield monitor data for a corn field in Argentina with variable nitrogen.,3443,No sign found,Equal groups,0.5833
+agridat,lee.potatoblight,Repeated measurements of resistance to potato blight,14570,No sign found,,0.5
+agridat,lehmann.millet.uniformity,Uniformity trial of millet in India,396,No sign found,,0.7
+agridat,lehner.soybeanmold,"Yield, white mold, and sclerotia for soybeans in Brazil",382,No sign found,,0.8
+agridat,lord.rice.uniformity,Uniformity trial of rice,560,No sign found,,0.5
+agridat,minnesota.barley.weather,Monthly weather at 6 sites in Minnesota 1927-1936.,719,No sign found,Equal groups,0.6071
+agridat,minnesota.barley.yield,Multi-environment trial of barley in Minnesota at 6 sites in 1927-1936.,2083,No sign found,,1.0
+agridat,nonnecke.peas.uniformity,Uniformity trial of canning peas,540,No sign found,,0.7
+agridat,paez.coffee.uniformity,Uniformity trial of coffee,4190,No sign found,,0.6
+agridat,perry.springwheat,Multi-environment trial of wheat cultivars introduced 1860-1982.,560,No sign found,,0.6667
+agridat,riddle.wheat,Modified Latin Square experiments of wheat,650,No sign found,Equal groups,0.4
+agridat,shafii.rapeseed,Multi-environment trial of rapeseed in U.S.,648,Looks generated,Nothing is related; Equal groups,0.0
+agridat,shaw.oats,Multi-environment trial of oats in India,390,No sign found,Equal groups,0.3333
+agridat,smith.corn.uniformity,"Uniformity trial of corn, 3 years on same ground",360,No sign found,,0.6
+agridat,steptoe.morex.pheno,"Multi-environment trial of barley, phenotypic and genotypic data for a population of Steptoe x Morex",2432,No sign found,,0.9524
+agridat,summerby.multi.uniformity,"Uniformity trial of maize, oat, alfalfa, mangolds",2600,No sign found,,0.8667
+agridat,tesfaye.millet,Multi-environment trial of millet,415,No sign found,,0.8214
+agridat,verbyla.lupin,"Multi-environment trial of lupin, multiple varieties and densities",1420,No sign found,,0.6923
+agridat,vsn.lupin3,"Multi-environment trial of lupin, early generation trial",1236,No sign found,,0.7
+archdata,Handaxes,"Lower Paleolithic handaxes from Furze Platt, Maidenhead, Berkshire, England",600,No sign found,,0.9524
+asaur,ChanningHouse,Channing House Data,457,No sign found,,0.5
+asaur,prostateSurvival,prostateSurvival,14294,No sign found,,0.6
+bayesrules,airbnb,Chicago AirBnB Data,1561,No sign found,,0.7636
+bayesrules,airbnb_small,Chicago AirBnB Data,869,No sign found,,0.4545
+bayesrules,big_word_club,Big Word Club (BWC),818,No sign found,,0.5018
+bayesrules,bike_users,Capital Bikeshare Bike Ridership (Registered and Casual Riders),534,No sign found,,0.5
+bayesrules,bikes,Capital Bikeshare Bike Ridership,500,No sign found,,0.3788
+bayesrules,bird_counts,Bird Counts Data,18706,No sign found,,0.8
+bayesrules,climbers_sub,Himalayan Climber Data,2076,No sign found,,0.641
+bayesrules,coffee_ratings,Coffee Ratings Data,1339,No sign found,,0.7124
+bayesrules,coffee_ratings_small,Coffee Ratings Data,636,No sign found,,0.7556
+bayesrules,hotel_bookings,Hotel Bookings Data,1000,No sign found,,0.4857
+bayesrules,moma,Museum of Modern Art (MoMA) data,10964,No sign found,,0.9643
+bayesrules,penguins_bayes,Penguins Data,344,No sign found,Equal groups,0.7222
+bayesrules,pulse_of_the_nation,Cards Against Humanity's Pulse of the Nation Survey,1000,No sign found,,0.4095
+bayesrules,spotify,Spotify Song Data,350,No sign found,,0.7473
+bayesrules,weather_australia,Weather Data for 3 Australian Cities,300,No sign found,,0.4971
+bayesrules,weather_perth,"Weather Data for Perth, Australia",1000,No sign found,,0.8758
+betareg,LossAversion,(No) Myopic Loss Aversion in Adolescents,570,No sign found,,0.4286
+boot,aids,Delay in AIDS Reporting in England and Wales,570,No sign found,,0.5333
+boot,channing,Channing House Data,462,No sign found,,0.5
+boot,neuro,Neurophysiological Point Process Data,469,No sign found,,1.0
+camerondata,fishing,Fishing mode choice,1182,No sign found,Endless decimals,0.9167
+camerondata,incpanel,Hourly wages,4856,No sign found,,0.8214
+camerondata,jobless,Unemployment duration,3343,No sign found,,0.3669
+camerondata,laborpanel,Hours worked and wages,5320,No sign found,,0.6429
+camerondata,laborpanelprec,Hours worked and wages (more precision),5320,No sign found,,0.7143
+camerondata,nswproject,Training and earnings,2675,No sign found,,0.8693
+camerondata,patentsrd,Patents and R&D,346,No sign found,,0.942
+camerondata,randhealth,Health expenditures and insurance plans,20190,No sign found,,0.6351
+camerondata,schooling,Returns to schooling,5226,No sign found,,0.6539
+camerondata,vietnam_hh,Vietnam health care use (household level),5999,No sign found,,0.7857
+camerondata,vietnam_ind,Vietnam health care use (individual level),27766,No sign found,,0.4545
+camerondata,vietnamlss,Household medical expenditure,5999,No sign found,Endless decimals,0.8333
+carData,Arrests,Arrests for Marijuana Possession,5226,No sign found,Copied rows,0.6429
+carData,BEPS,British Election Panel Study,1525,No sign found,,0.6444
+carData,CES11,"2011 Canadian National Election Study, With Attitude Toward Abortion",2231,No sign found,Copied rows,0.7857
+carData,Chile,Voting Intentions in the 1988 Chilean Plebiscite,2700,No sign found,,0.7143
+carData,Depredations,Minnesota Wolf Depredation Data,434,No sign found,,0.8
+carData,Greene,Refugee Appeals,384,No sign found,,0.5333
+carData,GSSvocab,Data from the General Social Survey (GSS) from the National Opinion Research Center of the University of Chicago.,28867,No sign found,,0.6071
+carData,KosteckiDillon,Treatment of Migraine Headaches,4152,No sign found,,0.8611
+carData,MplsStops,Minneapolis Police Department 2017 Stop Data,51920,No sign found,,0.8
+carData,Mroz,U.S. Women's Labor-Force Participation,753,No sign found,,0.4643
+carData,Rossi,Rossi et al.'s Criminal Recidivism Data,432,No sign found,,0.5556
+carData,Salaries,Salaries for Professors,397,No sign found,,0.6
+carData,SLID,Survey of Labour and Income Dynamics,7425,No sign found,,0.7
+carData,Wells,Well Switching in Bangladesh,3020,No sign found,,0.5
+carData,Wong,Post-Coma Recovery of IQ,331,No sign found,,0.2857
+carData,WVS,World Values Surveys,5381,No sign found,,0.4
+CardioDataSets,acs_patients_df,Acute Coronary Syndrome (ACS) Patient Data,857,No sign found,,0.3015
+CardioDataSets,betablockers_matrix,FDA Beta Blockers Adverse Events,501,No sign found,,1.0
+CardioDataSets,cardiac_gwas_df,Coronary Artery Disease GWAS Meta-Analysis,9919,No sign found,,0.6667
+CardioDataSets,cardioRiskFactors_df,Cardiovascular Risk Factors,998,No sign found,,0.8132
+CardioDataSets,heartdisease_tbl_df,Heart Disease Patients Clinical Data,303,No sign found,,0.2778
+CardioDataSets,heartfailure_df,Heart Failure rehospitalization risk,3068,No sign found,,0.4
+CardioDataSets,mriCardioVars_tbl_df,Elderly CV/MRI and Biomarkers,735,No sign found,,0.2381
+CardioDataSets,muscatine_coronary_risk_df,Muscatine pediatric CRF,14568,No sign found,Equal groups,0.381
+CardioDataSets,patient_CAV_df,CAV in Heart Transplant Patients,2803,No sign found,,0.8
+CardioDataSets,scottish_CVD_df,Scottish Health Survey CVD,8804,No sign found,,0.4762
+causaldata,abortion,Data on abortion legalization and sexually transmitted infections,19584,No sign found,Equal groups; Endless decimals,0.481
+causaldata,adult_services,Data from a survey of internet-mediated sex workers,1787,No sign found,,0.2495
+causaldata,black_politicians,"Data from ""Black Politicians are More Intrinsically Motivated to Advance Blacks' Interests""",5593,No sign found,,0.5714
+causaldata,castle,Data on castle-doctrine statutes and violent crime,550,No sign found,Endless decimals,0.3393
+causaldata,ccdrug,Data on Drug Arrests from the Crown Court Sentencing Survey,16973,No sign found,,0.4095
+causaldata,close_college,Data from Card (1995) to estimate the effect of college education on earnings,3010,No sign found,,0.8571
+causaldata,close_elections_lmb,"A close-elections regression discontinuity study from Lee, Moretti, and Butler (2004)",13588,No sign found,,0.8929
+causaldata,cps_mixtape,Observational counterpart to nsw_mixtape data,15992,No sign found,,0.7222
+causaldata,gapminder,Gapminder data,1704,No sign found,,0.8333
+causaldata,gov_transfers,"Data from ""Government Transfers and Political Support""",1948,No sign found,,0.6
+causaldata,mortgages,"Data from ""How do Mortgage Subsidies Affect Home Ownership? Evidence from the Mid-Century GI Bills""",214144,No sign found,,0.4
+causaldata,Mroz,U.S. Women's Labor-Force Participation,753,No sign found,,0.4643
+causaldata,nhefs,National Health and Nutrition Examination Survey Data I Epidemiologic Follow-up Study,1629,No sign found,,0.2529
+causaldata,nhefs_complete,Complete-Data National Health and Nutrition Examination Survey Data I Epidemiologic Follow-up Study,1566,No sign found,,0.2497
+causaldata,nsw_mixtape,Data from the National Supported Work Demonstration (NSW) job-training program,445,No sign found,,0.2
+causaldata,restaurant_inspections,Data on Restaurant Inspections,27178,No sign found,,0.6667
+causaldata,scorecard,Earnings and Loan Repayment in US Four-Year Colleges,48445,No sign found,,0.9333
+causaldata,social_insure,"Data from ""Social Networks and the Decision to Insure""",1410,No sign found,,0.2909
+causaldata,texas,Data on prison capacity expansion in Texas,816,No sign found,Endless decimals,0.8667
+causaldata,thornton_hiv,Data from HIV information experiment in Thornton (2008),4820,No sign found,,0.4286
+collegeScorecard,school,College Scorecard: School Data,11300,No sign found,,0.5362
+COUNT,affairs,affairs,601,No sign found,Copied rows,0.3072
+COUNT,azcabgptca,azcabgptca,1959,No sign found,,0.3333
+COUNT,azpro,azpro,3589,No sign found,,0.7333
+COUNT,azprocedure,azprocedure,3589,No sign found,,0.7333
+COUNT,loomis,loomis,410,No sign found,Copied rows,0.6545
+COUNT,mdvis,mdvis,2227,No sign found,,0.6282
+COUNT,medpar,medpar,1495,No sign found,,0.5556
+COUNT,rwm1984,rwm1984,3874,No sign found,,0.5619
+COUNT,rwm5yr,rwm5yr,19609,No sign found,,0.4412
+crch,RainIbk,Precipitation Observations and Forecasts for Innsbruck,4971,No sign found,Endless decimals,1.0
+crimedatasets,Boston_df,Boston Housing Data,506,No sign found,,0.8681
+crimedatasets,crimOffenders_df,Criminal Offenders Screened in Florida,5855,No sign found,Endless decimals,0.5917
+crimedatasets,Fatality_df,Drunk Driving Laws and Traffic Deaths,336,No sign found,Endless decimals,0.6
+crimedatasets,FBICriminal_tbl_df,FBI Criminal Background Check System,11648,No sign found,,0.9044
+crimedatasets,homicides15_tbl_df,Homicides in Nine US Cities (2015),1922,No sign found,,1.0
+crimedatasets,NCAdata_tbl_df,Interim Dane Data with New Criminal Activity (NCA),1891,No sign found,,0.5088
+crimedatasets,NigeriaTerrorism_df,Nigeria Terrorism Data,312,No sign found,,0.5333
+crimedatasets,NVCAdata_tbl_df,Interim Data with New Violent Criminal Activity (NVCA),1891,No sign found,,0.4971
+crimedatasets,police_shootings_tbl_df,Fatal Police Shootings data,6421,No sign found,,0.3214
+crimedatasets,Suicide_Germany_df,Suicide Rates in Germany,306,No sign found,,0.4667
+crimedatasets,vehiclethefts_tbl_df,NYC Vehicle Thefts (2014-2017),35746,No sign found,,0.8333
+DAAG,cps1,Labour Training Evaluation Data,15992,No sign found,,0.7222
+DAAG,cps2,Labour Training Evaluation Data,2369,No sign found,,0.7778
+DAAG,cps3,Labour Training Evaluation Data,429,No sign found,,0.5556
+DAAG,cricketer,Lifespans of UK 1st class cricketers born 1840-1960,5960,No sign found,Copied rows,0.75
+DAAG,dengue,"Dengue prevalence, by administrative region",2000,No sign found,Endless decimals,1.0
+DAAG,edcT,EPICA Dome C Ice Core 800KYr Temperature Estimates,5788,No sign found,,1.0
+DAAG,headInjury,Minor Head Injury (Simulated) Data,3121,No sign found,Copied rows,0.4182
+DAAG,mifem,WHO Monica Data,1295,No sign found,,0.8222
+DAAG,monica,WHO Monica Data,6367,No sign found,,0.7727
+DAAG,nassCDS,Airbag and other influences on accident fatalities,26217,No sign found,,0.5495
+DAAG,nsw74demo,Labour Training Evaluation Data,445,No sign found,,0.2
+DAAG,nsw74psid1,Labour Training Evaluation Data,2675,No sign found,,0.8444
+DAAG,nsw74psid3,Labour Training Evaluation Data,313,No sign found,,0.4889
+DAAG,nswdemo,Labour Training Evaluation Data,722,No sign found,,0.2889
+DAAG,nswpsid1,Labour Training Evaluation Data,2787,No sign found,,0.9556
+DAAG,psid1,Labour Training Evaluation Data,2490,No sign found,,0.75
+DAAG,science,School Science Survey Data,1385,No sign found,,0.7143
+DAAG,spam7,Spam E-mail Data,4601,No sign found,,1.0
+DAAG,stVincent,Averages by block of yields for the St. Vincent Corn data,324,No sign found,,0.4
+DAAG,vlt,Video Lottery Terminal Data,345,No sign found,,0.3
+datasets,penguins,"Measurements of Penguins near Palmer Station, Antarctica",344,No sign found,,0.6786
+datasets,quakes,Locations of Earthquakes off Fiji,1000,No sign found,,0.8
+dplyr,storms,Storm tracks data,20778,No sign found,,0.6182
+dragracer,rpdr_contep,RuPaul's Drag Race Episode-Contestant Data,2320,No sign found,,0.3462
+dslabs,brca,Breast Cancer Wisconsin Diagnostic Dataset from UCI Machine Learning Repository,569,No sign found,,0.8831
+dslabs,gapminder,Gapminder Data,10545,No sign found,,0.9333
+dslabs,movielens,Movie ratings,100004,No sign found,,0.6667
+dslabs,olive,Italian olive,572,No sign found,,0.9778
+dslabs,polls_us_election_2016,Fivethirtyeight 2016 Poll Data,4208,No sign found,,0.9722
+dslabs,us_contagious_diseases,Contagious disease data for US states,16065,No sign found,,1.0
+Ecdat,Benefits,Unemployment of Blue Collar Workers,4877,No sign found,,0.4632
+Ecdat,BudgetFood,Budget Share of Food for Spanish Households,23972,No sign found,,0.8
+Ecdat,BudgetItaly,Budget Shares for Italian Households,1729,No sign found,Endless decimals,0.9818
+Ecdat,BudgetUK,Budget Shares of British Households,1519,No sign found,,0.7778
+Ecdat,Capm,Stock Market Data,516,No sign found,,0.9
+Ecdat,Car,Stated Preferences for Car Choice,4654,No sign found,Endless decimals,0.5871
+Ecdat,Caschool,The California Test Score Data Set,420,No sign found,,0.6703
+Ecdat,Catsup,Choice of Brand for Catsup,2798,No sign found,,0.5934
+Ecdat,Cigar,Cigarette Consumption,1380,No sign found,,0.7222
+Ecdat,Cigarette,The Cigarette Consumption Panel Data Set,528,No sign found,,1.0
+Ecdat,Clothing,Sales Data of Men's Fashion Stores,400,No sign found,,0.6667
+Ecdat,Computers,Prices of Personal Computers,6259,No sign found,,0.9111
+Ecdat,Cracker,Choice of Brand for Crackers,3292,No sign found,,0.5604
+Ecdat,Crime,Crime in North Carolina,630,No sign found,,0.6993
+Ecdat,CRSPday,Daily Returns from the CRSP Database,2528,No sign found,,0.5238
+Ecdat,Diamond,Pricing the C's of Diamond Stones,308,No sign found,,0.6
+Ecdat,DoctorAUS,Doctor Visits in Australia,5190,No sign found,,0.7692
+Ecdat,DoctorContacts,Contacts With Medical Doctor,20186,No sign found,,0.6
+Ecdat,Fair,Extramarital Affairs Data,601,No sign found,,0.4444
+Ecdat,Fatality,Drunk Driving Laws and Traffic Deaths,336,No sign found,Endless decimals,0.6
+Ecdat,Fishing,Choice of Fishing Mode,1182,No sign found,,0.9091
+Ecdat,Garch,Daily Observations on Exchange Rates of the US Dollar Against Other Currencies,1867,No sign found,,0.7143
+Ecdat,Gasoline,Gasoline Consumption,342,No sign found,Endless decimals,1.0
+Ecdat,Griliches,Wage Data,758,No sign found,,0.5211
+Ecdat,Hdma,The Boston HMDA Data Set,2381,No sign found,,0.5897
+Ecdat,Heating,Heating System Choice in California Houses,900,No sign found,Equal groups,0.3
+Ecdat,Hedonic,Hedonic Prices of Census Tracts in Boston,506,No sign found,,0.8857
+Ecdat,HI,Health Insurance and Hours Worked By Wives,22272,No sign found,,0.5385
+Ecdat,Hmda,The Boston HMDA Data Set,2381,No sign found,,0.5897
+Ecdat,Housing,Sales Prices of Houses in the City of Windsor,546,No sign found,,0.5303
+Ecdat,Irates,Monthly Interest Rates,531,No sign found,,1.0
+Ecdat,Kakadu,Willingness to Pay for the Preservation of the Kakadu National Park,1827,No sign found,,0.7186
+Ecdat,Ketchup,Choice of Brand for Ketchup,4956,No sign found,,0.9048
+Ecdat,LaborSupply,Wages and Hours Worked,5320,No sign found,,0.5714
+Ecdat,Males,Wages and Education of Young Males,4360,No sign found,,0.6061
+Ecdat,Mathlevel,Level of Calculus Attained for Students Taking Advanced Micro-economics,609,No sign found,,0.3214
+Ecdat,MedExp,Structure of Demand for Medical Care,5574,No sign found,,0.6476
+Ecdat,Mishkin,Inflation and Interest Rates,491,No sign found,,1.0
+Ecdat,Mode,Mode Choice,453,No sign found,Endless decimals,0.4167
+Ecdat,ModeChoice,Data to Study Travel Mode Choice,840,No sign found,,0.7143
+Ecdat,Mroz,Labor Supply Data,753,No sign found,,0.4314
+Ecdat,MunExp,Municipal Expenditure Data,2385,No sign found,Endless decimals,0.9
+Ecdat,NaturalPark,Willingness to Pay for the Preservation of the Alentejo Natural Park,312,No sign found,Equal groups,0.4286
+Ecdat,OFP,Visits to Physician Office,4406,No sign found,,0.5098
+Ecdat,Participation,Labor Force Participation,872,No sign found,,0.7619
+Ecdat,PatentsHGH,Dynamic Relation Between Patents and R&D,1730,No sign found,,0.8301
+Ecdat,PatentsRD,"Patents, R&D and Technological Spillovers for a Panel of Firms",1629,No sign found,,0.7619
+Ecdat,Pricing,Returns of Size-based Portfolios,418,No sign found,,0.8182
+Ecdat,Produc,Us States Production,816,No sign found,,0.7857
+Ecdat,PSID,Panel Survey of Income Dynamics,4856,No sign found,,0.8214
+Ecdat,RetSchool,Return to Schooling,5225,No sign found,,0.7279
+Ecdat,Schooling,Wages and Schooling,3010,No sign found,,0.664
+Ecdat,Somerville,Visits to Lake Somerville,659,No sign found,,0.4643
+Ecdat,Star,Effects on Learning of Small Class Sizes,5748,No sign found,Equal groups,0.6071
+Ecdat,SumHes,The Penn Table,3250,No sign found,,0.7333
+Ecdat,Tobacco,Households Tobacco Budget Share,2724,No sign found,,0.8333
+Ecdat,Train,Stated Preferences for Train Traveling,2929,No sign found,,0.7091
+Ecdat,Treatment,Evaluating Treatment Effect of Training on Earnings,2675,No sign found,,0.9556
+Ecdat,Tuna,Choice of Brand for Tuna,13705,No sign found,,0.9643
+Ecdat,UnempDur,Unemployment Duration,3343,No sign found,,0.7455
+Ecdat,Unemployment,Unemployment Duration,452,No sign found,,0.5
+Ecdat,VietNamH,Medical Expenses in Vietnam (household Level),5999,No sign found,,0.7818
+Ecdat,VietNamI,Medical Expenses in Vietnam (individual Level),27765,No sign found,,0.4545
+Ecdat,Wages,Panel Data of Individual Wages,4165,No sign found,,0.8182
+Ecdat,Workinghours,Wife Working Hours,3382,No sign found,,0.697
+Ecdat,Yogurt,Choice of Brand for Yogurts,2412,No sign found,Copied rows,0.6667
+experimentr,easton,"Data from ""The Democracy of Dating: How Political Affiliations Shape Relationship Formation""",725,No sign found,,0.1
+fishdata,juvenile_growth,Growth data of juvenile fish,87581,No sign found,,0.3333
+fishdata,juvenile_metrics,Juvenile fish metrics data,496,No sign found,,0.4667
+fivethirtyeight,august_senate_polls,How Much Trouble Is Ted Cruz Really In?,594,No sign found,,0.8929
+fivethirtyeight,bechdel,The Dollar-And-Cents Case Against Hollywood's Exclusion of Women,1794,No sign found,,0.7857
+fivethirtyeight,bob_ross,A Statistical Analysis of the Work of Bob Ross,403,No sign found,,0.141
+fivethirtyeight,comma_survey,"Elitist, Superfluous, Or Popular? We Polled Americans on the Oxford Comma",1129,No sign found,,0.3788
+fivethirtyeight,congress_age,Both Republicans And Democrats Have an Age Problem,18635,No sign found,,0.5
+fivethirtyeight,dem_candidates,Democratic Primary Candidates 2018,811,No sign found,,0.2991
+fivethirtyeight,flying,41 Percent Of Fliers Think You're Rude If You Recline Your Seat,1040,No sign found,,0.2826
+fivethirtyeight,food_world_cup,The FiveThirtyEight International Food Association's 2014 World Cup,1373,No sign found,,0.5714
+fivethirtyeight,forecast_results_2018,How FiveThirtyEight's 2018 Midterm Forecasts Did,1518,No sign found,,0.8095
+fivethirtyeight,foul_balls,We Watched 906 Foul Balls To Find Out Where The Most Dangerous Ones,906,No sign found,,0.8667
+fivethirtyeight,generic_polllist,Congress Generic Ballot Polls,1981,No sign found,,0.9697
+fivethirtyeight,generic_topline,Congress Generic Ballot Polls,1447,No sign found,,1.0
+fivethirtyeight,governor_state_forecast,2018 Governors Forecast,7743,No sign found,,0.7619
+fivethirtyeight,house_national_forecast,2018 House Forecast,588,No sign found,,0.9778
+fivethirtyeight,impeachment_polls,Do Americans Support Impeaching Trump?,388,No sign found,,0.9619
+fivethirtyeight,librarians,Where Are America's Librarians?,371,No sign found,,0.9048
+fivethirtyeight,media_mentions_cable,2020 Presidential Candidates Media Mentions,972,No sign found,,1.0
+fivethirtyeight,mlb_as_play_talent,The Best MLB All-Star Teams Ever,3930,No sign found,,0.6515
+fivethirtyeight,nba_draft_2015,Projecting The Top 50 Players In The 2015 NBA Draft Class,1090,No sign found,Endless decimals,0.8095
+fivethirtyeight,nba_elo_latest,NBA Elo Ratings,1230,No sign found,Endless decimals,0.8636
+fivethirtyeight,ncaa_w_bball_tourney,The Rise And Fall Of Women's NCAA Tournament Dynasties,2092,No sign found,,0.95
+fivethirtyeight,riddler_castles,Can You Rule Riddler Nation?,1387,No sign found,,1.0
+fivethirtyeight,riddler_castles2,"The Battle For Riddler Nation, Round 2",932,No sign found,,1.0
+fivethirtyeight,san_andreas,The Rock Isn't Alone: Lots Of People Are Worried About 'The Big One',1013,No sign found,,0.6727
+fivethirtyeight,sandy_311,The (Very) Long Tail Of Hurricane Recovery,1783,No sign found,Copied rows,0.9778
+fivethirtyeight,senate_national_forecast,Senate Forecast 2018,450,No sign found,,0.9778
+fivethirtyeight,senate_seat_forecast,Senate Forecast 2018,28353,No sign found,,0.8611
+fivethirtyeight,state_words,What America’s Governors Are Talking About,2223,No sign found,Copied rows,1.0
+fivethirtyeight,steak_survey,How Americans Like Their Steak,550,No sign found,,0.0889
+fivethirtyeight,trump_approval_poll,How Popular is Donald Trump,4929,No sign found,,0.9231
+fivethirtyeight,trump_approval_trend,How Popular is Donald Trump,1704,No sign found,,1.0
+fivethirtyeight,unisex_names,The Most Common Unisex Names In America: Is Yours One Of Them?,919,No sign found,Endless decimals,0.5
+fivethirtyeight,US_births_1994_2003,Some People Are Too Superstitious To Have A Baby On Friday The 13th,3652,No sign found,Equal groups,0.3
+fivethirtyeight,US_births_2000_2014,Some People Are Too Superstitious To Have A Baby On Friday The 13th,5479,No sign found,,0.3
+fivethirtyeight,weather_check,Where People Go To Check The Weather,928,No sign found,,0.3333
+folio,bronze,Chinese Ritual Bronzes,369,No sign found,,0.7818
+folio,intcal09,IntCal09,3522,No sign found,,1.0
+folio,intcal20,IntCal20,9501,No sign found,,1.0
+folio,law2006,Law Dome Ice Core,2004,No sign found,,1.0
+folio,loire,Medieval Ceramics from the Loire Basin,332,No sign found,,0.4364
+folio,spratt2016,Late Pleistocene Sea Level Stack,799,No sign found,,1.0
+folio,verre,French Medieval Glass Composition,398,No sign found,,0.9273
+folio,zuni,Zuni Ceramics,420,No sign found,,0.3309
+fpp2,departures,Total monthly departures from Australia,498,No sign found,,1.0
+fpp2,prisonLF,prison,1536,No sign found,Equal groups,0.5
+fpp3,aus_accommodation,Australian accommodation data,592,No sign found,,0.8333
+fpp3,aus_mortality,Australian mortality data,7740,No sign found,,0.8333
+gapminder,gapminder,Gapminder data,1704,No sign found,,0.8333
+gapminder,gapminder_unfiltered,"Gapminder data, unfiltered.",3313,No sign found,,1.0
+geepack,dietox,Growth curves of pigs in a 3x3 factorial experiment,861,No sign found,Equal groups,0.4286
+geepack,muscatine,Data on Obesity from the Muscatine Coronary Risk Factor Study.,14568,No sign found,Equal groups,0.381
+geepack,respiratory,Data from a clinical trial comparing two treatments for a respiratory illness,444,No sign found,Equal groups,0.4286
+geepack,spruce,Log-size of 79 Sitka spruce trees,1027,No sign found,,0.6
+generalCorr,da,internal da,1176,No sign found,,0.808
+generalCorr,da2Lag,internal da2Lag,1176,No sign found,,0.7815
+generalCorr,mtx,internal mtx,1176,No sign found,Copied rows,0.6608
+generalCorr,mtx0,internal mtx0,1176,No sign found,,0.967
+generalCorr,mtx2,internal mtx2,1176,No sign found,Copied rows,0.7059
+generalCorr,rhs.lag2,internal rhs.lag2,1176,No sign found,Copied rows,0.9636
+generalCorr,rhs1,internal rhs1,1176,No sign found,Copied rows,1.0
+ggplot2,diamonds,"Prices of over 50,000 round cut diamonds",53940,No sign found,,0.9333
+ggplot2,economics,US economic time series,574,No sign found,,1.0
+ggplot2,midwest,Midwest demographics,437,No sign found,Endless decimals,0.8333
+ggplot2,txhousing,Housing sales in TX,8602,No sign found,,0.6667
+ggplot2movies,movies,Movie information and user ratings from IMDB.com.,58788,No sign found,,0.8619
+gt,gibraltar,"Weather conditions in Gibraltar, May 2023",1431,No sign found,,1.0
+gt,nuclides,Nuclide data,3383,No sign found,,1.0
+gt,sp500,Daily S&P 500 Index data from 1950 to 2015,16607,No sign found,,1.0
+gt,towny,Populations of all municipalities in Ontario from 1996 to 2021,414,No sign found,,0.9333
+heplots,Oslo,Oslo Transect Subset Data,332,No sign found,Endless decimals,0.4725
+heplots,peng,"Size measurements for penguins near Palmer Station, Antarctica",333,No sign found,,0.6786
+heplots,TIPI,Data on the Ten Item Personality Inventory,1799,No sign found,,0.5583
+HistData,CholeraDeaths1849,"Daily Deaths from Cholera and Diarrhaea in England, 1849",730,No sign found,Equal groups,0.2
+HistData,GaltonFamilies,"Galton's data on the heights of parents and their children, by child",934,No sign found,,0.6429
+HistData,OldMaps,Latitudes and Longitudes of 39 Points in 11 Old Maps,468,No sign found,,0.6
+HistData,PearsonLee,Pearson and Lee's data on the Heights of Parents and Children by Gender,746,No sign found,Equal groups,0.6
+HistData,Pollen,Pollen Data Challenge,3848,No sign found,,1.0
+HistData,Prostitutes,Parent-Duchatelet's time-series data on the number of prostitutes in Paris,516,No sign found,,0.3333
+HistData,Quarrels,Statistics of Deadly Quarrels,779,No sign found,,0.6005
+HLMdiag,ahd,Methylprednisolone data,330,No sign found,,0.5
+HLMdiag,autism,Autism data,604,No sign found,,0.2381
+HLMdiag,radon,Radon data,919,No sign found,,0.6667
+HLMdiag,wages,Wages for male high school dropouts,6402,No sign found,,0.7714
+HSAUR,Forbes2000,The Forbes 2000 Ranking of the World's Biggest Companies (Year 2004),2000,No sign found,,1.0
+HSAUR,respiratory,Respiratory Illness Data,555,No sign found,Equal groups,0.5714
+insuranceData,AutoBi,Automobile Bodily Injury Claims,1340,No sign found,,0.1905
+insuranceData,ClaimsLong,Claims Longitudinal,120000,No sign found,,0.2
+insuranceData,dataCar,data Car,67856,No sign found,,0.3611
+insuranceData,dataOhlsson,Motorcycle Insurance,64548,No sign found,,0.6429
+insuranceData,SingaporeAuto,Singapore Automobile Claims,7483,No sign found,Copied rows,0.7048
+ipsRdbs,err_age,Errors in guessing ages of Southampton mathematicians,550,No sign found,,0.4889
+ISLR,Auto,Auto Data Set,392,No sign found,,0.9643
+ISLR,Caravan,The Insurance Company (TIC) Benchmark,5822,No sign found,,0.9846
+ISLR,Carseats,Sales of Child Car Seats,400,No sign found,,0.1091
+ISLR,College,U.S. News and World Report's College Data,777,No sign found,,0.9118
+ISLR,Credit,Credit Card Balance Data,400,No sign found,,0.0889
+ISLR,Hitters,Baseball Data,322,No sign found,Equal groups,0.538
+ISLR,OJ,Orange Juice Data,1070,No sign found,,0.9608
+ISLR,Smarket,S&P Stock Market Data,1250,No sign found,,0.5278
+ISLR,Wage,Mid-Atlantic Wage Data,3000,No sign found,,0.6889
+ISLR,Weekly,Weekly S&P Stock Market Data,1089,No sign found,,0.6111
+itsadug,eeg,"Raw EEG data, single trial, 50Hz.",1504,No sign found,,0.6667
+itsadug,simdat,Simulated time series data.,75600,No sign found,,0.5
+KMsurv,bfeed,data from Section 1.14,927,No sign found,,0.4667
+KMsurv,channing,data from Section 1.16,462,No sign found,,0.5
+KMsurv,kidtran,data from Section 1.7,863,No sign found,,0.3
+KMsurv,pneumon,data from Section 1.13,3470,No sign found,,0.4667
+KMsurv,std,data from Section 1.12,877,No sign found,,0.2016
+Lahman,AllstarFull,AllstarFull table,6425,No sign found,,0.6667
+Lahman,Appearances,Appearances table,128512,No sign found,,0.9722
+Lahman,AwardsShareManagers,AwardsShareManagers table,539,No sign found,,0.3
+Lahman,AwardsSharePlayers,AwardsSharePlayers table,7613,No sign found,,0.9
+Lahman,Batting,Batting table,128598,No sign found,,0.9649
+Lahman,BattingPost,BattingPost table,18687,No sign found,,0.8304
+Lahman,Fielding,Fielding table,174332,No sign found,,0.8
+Lahman,FieldingOF,FieldingOF table,12028,No sign found,,0.6
+Lahman,FieldingOFsplit,FieldingOFsplit table,45147,No sign found,,0.7111
+Lahman,FieldingPost,FieldingPost data,17934,No sign found,,0.9111
+Lahman,HallOfFame,Hall of Fame Voting Data,6426,No sign found,,0.7333
+Lahman,HomeGames,HomeGames table,3303,No sign found,,1.0
+Lahman,Managers,Managers table,4410,No sign found,,0.9524
+Lahman,People,People table,24270,No sign found,,0.1905
+Lahman,Pitching,Pitching table,57630,No sign found,,0.9687
+Lahman,PitchingPost,PitchingPost table,7474,No sign found,,0.755
+Lahman,SeriesPost,SeriesPost table,440,No sign found,,0.7333
+Lahman,Teams,Teams table,3614,No sign found,,0.9601
+lattice,USRegionalMortality,Mortality Rates in US by Cause and Gender,400,No sign found,Equal groups,0.4
+lme4,Arabidopsis,Arabidopsis clipping/fertilization data,625,No sign found,Equal groups,0.3929
+lme4,grouseticks,Data on red grouse ticks from Elston et al. 2001,403,No sign found,,0.8
+lme4,InstEval,University Lecture/Instructor Evaluations by Students at ETH,73421,No sign found,,0.4762
+lme4,salamander,Mountain dusky salamander mating,360,No sign found,Equal groups,0.5357
+lme4,schizophrenia,National Institute of Mental Health Schizophrenia Collaborative Study,1603,No sign found,,0.75
+lme4,toenail,Toenail onychomycosis data from dermatophyte infections,1908,No sign found,,0.4
+lme4,VerbAgg,Verbal Aggression item responses,7584,No sign found,Equal groups,0.4643
+MASS,Aids2,Australian AIDS Survival Data,2843,No sign found,,0.5238
+MASS,biopsy,Biopsy Data on Breast Cancer Patients,699,No sign found,,0.8727
+MASS,Boston,Housing Values in Suburbs of Boston,506,No sign found,,0.8681
+MASS,gilgais,Line Transect of Soil in Gilgai Territory,365,No sign found,,1.0
+MASS,nlschools,Eighth-Grade Pupils in the Netherlands,2287,No sign found,,0.6667
+MASS,OME,Tests of Auditory Perception in Children with OME,1097,No sign found,,0.5238
+MASS,Pima.te,Diabetes in Pima Indian Women,332,No sign found,,0.6071
+MASS,Pima.tr2,Diabetes in Pima Indian Women,300,No sign found,,0.2857
+MatchIt,lalonde,"Data from National Supported Work Demonstration and PSID, as analyzed by Dehejia and Wahba (1999).",614,No sign found,,0.8056
+MedDataSets,Aids2_df,Australian AIDS Survival Data,2843,No sign found,,0.5238
+MedDataSets,babies_tbl_df,The Child Health and Development Studies,1236,No sign found,,0.381
+MedDataSets,bdims_tbl_df,Body measurements of 507 physically active individuals.,507,No sign found,,0.96
+MedDataSets,Pima_te_df,Diabetes in Pima Indian Women,332,No sign found,,0.6071
+MedDataSets,Pima_tr2_df,Diabetes in Pima Indian Women,300,No sign found,,0.2857
+MedDataSets,smoking_tbl_df,UK Smoking Data,1691,No sign found,,0.5556
+mediation,boundsdata,Example Data for the Design Functions,1000,No sign found,,0.4762
+mediation,CEDdata,Example Data for the Crossover Encouragement Design,2000,No sign found,Equal groups,0.4762
+mediation,jobs,JOBS II data,899,No sign found,,0.2941
+mediation,school,School-level data,568,No sign found,,0.8333
+mediation,student,Hypothetical student-level data,9679,No sign found,,0.4359
+medicaldata,blood_storage,Retrospective Cohort Study of the Effects of Blood Storage on Prostate Cancer,316,No sign found,,0.2484
+medicaldata,covid_testing,Deidentified Results of COVID-19 testing at the Children's Hospital of Pennsylvania (CHOP) in 2020,15524,No sign found,,0.5636
+medicaldata,indo_rct,RCT of Indomethacin for Prevention of Post-ERCP Pancreatitis,602,No sign found,,0.3514
+medicaldata,opt,Obstetrics and Periodontal Therapy Dataset,823,No sign found,,0.4398
+mi,CHAIN,Subset of variables from the CHAIN project,532,No sign found,,0.1429
+mi,nlsyV,National Longitudinal Survey of Youth Extract,400,No sign found,,0.7143
+MLDataR,care_home_incidents,Care Home Incidents,1216,No sign found,Copied rows,0.4697
+MLDataR,csgo,csgo,1133,No sign found,,0.5083
+MLDataR,diabetes_data,Diabetes datasets,520,No sign found,Copied rows,0.7059
+MLDataR,heartdisease,Heart disease dataset,918,No sign found,,0.8
+MLDataR,long_stayers,Long stayers dataset,768,No sign found,Equal groups,0.0714
+MLDataR,PreDiabetes,PreDiabetes dataset,3059,No sign found,,0.3611
+MLDataR,stroke_classification,Stroke Classification dataset,5110,No sign found,,0.5778
+MLDataR,thyroid_disease,Thyroid disease dataset,3772,No sign found,,0.2786
+mlmRev,bdf,Language Scores of 8-Graders in The Netherlands,2287,No sign found,,0.7179
+mlmRev,Chem97,Scores on A-level Chemistry in 1997,31022,No sign found,,0.2857
+mlmRev,Contraception,Contraceptive use in Bangladesh,1934,No sign found,,0.7
+mlmRev,egsingle,US Sustaining Effects study,7230,No sign found,,0.5
+mlmRev,Exam,Exam scores from inner London,4059,No sign found,Endless decimals,0.6667
+mlmRev,Gcsemv,GCSE exam score,1905,No sign found,,0.7
+mlmRev,guImmun,Immunization in Guatemala,2159,No sign found,,0.6364
+mlmRev,guPrenat,Prenatal care in Guatemala,2449,No sign found,,0.7121
+mlmRev,Hsb82,High School and Beyond - 1982,7185,No sign found,,0.6071
+mlmRev,Mmmec,Malignant melanoma deaths in Europe,354,No sign found,,1.0
+mlmRev,s3bbx,Covariates in the Rodriguez and Goldman simulation,2449,No sign found,,0.9
+mlmRev,s3bby,Responses simulated by Rodriguez and Goldman,2449,No sign found,Equal groups,1.0
+mlmRev,ScotsSec,Scottish secondary school scores,3435,No sign found,,0.6667
+mlmRev,Socatt,Social Attitudes Survey,1056,No sign found,,0.5556
+mlmRev,star,Student Teacher Achievement Ratio (STAR) project data,26796,Look closer,Flat measurements,0.5515
+modeldata,ad_data,Alzheimer's disease data,333,No sign found,Endless decimals,0.418
+modeldata,ames,Ames Housing Data,2930,No sign found,,0.8232
+modeldata,attrition,Job attrition,1470,No sign found,,0.1747
+modeldata,biomass,Biomass data,536,No sign found,,0.7143
+modeldata,car_prices,Kelly Blue Book resale data for 2005 model year GM cars,804,No sign found,Copied rows,0.6985
+modeldata,cat_adoption,Cat Adoption,2257,No sign found,,0.2316
+modeldata,cells,Cell body segmentation,2019,No sign found,Endless decimals,0.8319
+modeldata,check_times,Execution time data,13626,No sign found,,0.6957
+modeldata,Chicago,Chicago ridership data,5698,No sign found,,0.6825
+modeldata,concrete,Compressive strength of concrete mixtures,1030,No sign found,,0.9722
+modeldata,credit_data,Credit data,4454,No sign found,,0.7308
+modeldata,deliveries,Food Delivery Time Data,10012,Look closer,Nothing is related,0.0079
+modeldata,hotel_rates,Daily Hotel Rate Data,15402,No sign found,,0.7947
+modeldata,hpc_cv,Class probability predictions,3467,No sign found,Endless decimals,0.7143
+modeldata,hpc_data,High-performance computing system data,4331,No sign found,,0.9048
+modeldata,leaf_id_flavia,Leaf identification data (Flavia),1907,No sign found,Endless decimals,0.8508
+modeldata,lending_club,Loan data,9857,No sign found,,0.5263
+modeldata,mlc_churn,Customer churn data,5000,No sign found,,0.076
+modeldata,penguins,Palmer Station penguin data,344,No sign found,,0.9048
+modeldata,Sacramento,Sacramento CA home prices,932,No sign found,,0.9048
+modeldata,stackoverflow,Annual Stack Overflow Developer Survey Data,5594,No sign found,,0.281
+modeldata,taxi,Chicago taxi data set,10000,No sign found,,0.4286
+modeldata,wa_churn,Watson churn data,7043,No sign found,,0.8158
+mosaicData,Birthdays,US Births in 1969 - 1988,372864,No sign found,,0.1
+mosaicData,Births,US Births,7305,Look closer,Flat measurements; Equal groups,0.381
+mosaicData,Births2015,US Births,365,No sign found,Equal groups,0.4
+mosaicData,Births78,US Births,365,No sign found,Equal groups,0.4
+mosaicData,BirthsCDC,US Births,3652,No sign found,Equal groups,0.381
+mosaicData,BirthsSSA,US Births,5479,No sign found,Equal groups,0.381
+mosaicData,CPS85,Data from the 1985 Current Population Survey (CPS85),534,No sign found,,0.2909
+mosaicData,Galton,Galton's dataset of parent and child heights,898,No sign found,,0.7333
+mosaicData,Gestation,Data from the Child Health and Development Studies,1236,No sign found,,0.4305
+mosaicData,HELPfull,Health Evaluation and Linkage to Primary Care,1472,No sign found,,0.2602
+mosaicData,HELPmiss,Health Evaluation and Linkage to Primary Care,470,No sign found,,0.1969
+mosaicData,HELPrct,Health Evaluation and Linkage to Primary Care,453,No sign found,,0.2143
+mosaicData,SaratogaHouses,Houses in Saratoga County (2006),1728,No sign found,,0.8583
+mosaicData,TenMileRace,Cherry Blossom Race,8636,No sign found,,1.0
+mosaicData,Weather,Weather,3655,No sign found,Equal groups,0.8095
+mstate,aidssi,Data from the Amsterdam Cohort Studies on HIV infection and AIDS,329,No sign found,,1.0
+mstate,aidssi2,Data from the Amsterdam Cohort Studies on HIV infection and AIDS,329,No sign found,,0.6944
+mstate,ebmt1,Data from the European Society for Blood and Marrow Transplantation (EBMT),1977,No sign found,,0.7333
+mstate,ebmt2,Data from the European Society for Blood and Marrow Transplantation (EBMT),8966,No sign found,,0.75
+mstate,ebmt3,Data from the European Society for Blood and Marrow Transplantation (EBMT),2204,No sign found,,0.6071
+mstate,ebmt4,Data from the European Society for Blood and Marrow Transplantation (EBMT),2279,No sign found,,0.6923
+mstate,prothr,Abnormal prothrombin levels in liver cirrhosis,2152,No sign found,Equal groups,0.5357
+multgee,arthritis,Rheumatoid Arthritis Clinical Trial,906,No sign found,,0.381
+NeuroDataSets,AD_biomarkers_tbl_df,Alzheimer's Biomarkers,333,No sign found,Endless decimals,0.418
+NeuroDataSets,ADHD_df,ADHD Symptom Checklist for Children Aged 6–8 Years,355,No sign found,Copied rows,1.0
+NeuroDataSets,ASD_risks_tbl_df,Autism Spectrum Disorder (ASD) Risk Factors in Children,1985,No sign found,Copied rows,0.9877
+NeuroDataSets,brains_cognitive_matrix,BRAiNS Cohort Cognitive States Matrix,6240,No sign found,Copied rows,0.4697
+NeuroDataSets,epilepsy_drug_qol_df,SANAD Epilepsy Drug Treatment Quality of Life Study,1852,No sign found,,0.6111
+NeuroDataSets,migraine_treatment_df,Migraine Headache Treatment,4152,No sign found,,0.8611
+NeuroDataSets,neuro_pointprocess_matrix,Neurophysiological Point Process Data,469,No sign found,,1.0
+NeuroDataSets,nfl_concussions_tbl_df,Concussions in the National Football League (2012–2014),392,No sign found,,0.2692
+NeuroDataSets,OASIS_cross_tbl_df,Cross-sectional Brain MRI Data Across Adult Lifespan,436,No sign found,,0.4643
+NeuroDataSets,OASIS_long_tbl_df,Longitudinal MRI Data in Nondemented and Demented Older Adults,373,No sign found,,0.4545
+NeuroDataSets,TBI_military_tbl_df,Traumatic Brain Injury (TBI) in U.S. Military Personnel,438,No sign found,,0.5
+nlme,bdf,Language scores,2287,No sign found,,0.7179
+nlme,MathAchieve,Mathematics achievement scores,7185,No sign found,,0.6667
+nlme,Phenobarb,Phenobarbitol Kinetics,744,No sign found,,0.7333
+nlme,Quinidine,Quinidine Kinetics,1471,No sign found,,0.8939
+nlme,RatPupWeight,The weight of rat pups,322,No sign found,,0.7
+nlme,Remifentanil,Pharmacokinetics of Remifentanil,2107,No sign found,,0.8182
+nlme,Soybean,Growth of soybean plants,412,No sign found,,0.1667
+np,Engel95,1995 British Family Expenditure Survey,1655,No sign found,Endless decimals,0.8
+np,oecdpanel,Cross Country Growth Panel,616,No sign found,Endless decimals,0.8095
+np,wage1,Cross-Sectional Data on Wages,526,No sign found,,0.3188
+nycflights13,airports,Airport metadata,1458,No sign found,,1.0
+nycflights13,flights,Flights data,336776,No sign found,,0.7473
+nycflights13,planes,Plane metadata.,3322,No sign found,Copied rows,1.0
+nycflights13,weather,Hourly weather data,26115,No sign found,,0.7556
+OncoDataSets,BladderCancer_df,Bladder Cancer Recurrences,340,No sign found,,0.4762
+OncoDataSets,BloodStorageProstate_df,Effects of Blood Storage on Prostate Cancer Study,316,No sign found,,0.2484
+OncoDataSets,BreastCancerWI_df,Breast Cancer Wisconsin (Diagnostic),569,No sign found,,0.8831
+OncoDataSets,ChildCancer_df,Childhood Cancer Data from North Portugal,406,Look closer,Nothing is related,0.0
+OncoDataSets,ColonCancerChemo_df,Chemotherapy for Stage B/C Colon Cancer,1858,No sign found,,0.3238
+OncoDataSets,LungNodulesDetected_df,Incidental or Screen-Detected Lung Nodules,999,No sign found,,0.5
+OncoDataSets,ProstateMethylation_df,DNA Methylation Data from Patients Prostate Cancer,5067,No sign found,Endless decimals,1.0
+OncoDataSets,ProstateSurvival_df,Prostate Cancer Survival Data,14294,No sign found,,0.6
+OncoDataSets,RotterdamBreastCancer_df,Rotterdam Breast Cancer Data,2982,No sign found,,0.7692
+OncoDataSets,SkinCancerChemo_df,Simulated Data from Skin Cancer Chemoprevention Trial,894,No sign found,,0.2381
+OncoDataSets,SuspectedCancer_df,Suspected Cancer (SCAN) Pathway,750,No sign found,,0.2857
+OncoDataSets,USRegionalMortality_df,US Region Mortality Rates by Cause (Cancer) and Gender,400,No sign found,Equal groups,0.4
+OncoDataSets,WBreastCancer_tbl_df,Women with Breast Cancer Study,1207,No sign found,,0.5714
+openintro,acs12,"American Community Survey, 2012",2000,No sign found,,0.4545
+openintro,ames,"Housing prices in Ames, Iowa",2930,No sign found,,0.8074
+openintro,babies,The Child Health and Development Studies,1236,No sign found,,0.381
+openintro,bdims,Body measurements of 507 physically active individuals.,507,No sign found,,0.96
+openintro,birds,Aircraft-Wildlife Collisions,19302,No sign found,,0.8214
+openintro,births14,US births,1000,No sign found,,0.2821
+openintro,blizzard_salary,Blizzard Employee Voluntary Salary Info.,466,No sign found,,0.5714
+openintro,cars04,cars04,428,No sign found,,0.7034
+openintro,census,Random sample of 2000 U.S. Census Data,500,No sign found,,0.6
+openintro,cle_sac,Cleveland and Sacramento,500,No sign found,Equal groups,0.4762
+openintro,comics,comics,21821,No sign found,,0.4667
+openintro,cpu,CPU's Released between 2010 and 2020.,875,No sign found,,1.0
+openintro,email,Data frame representing information about a collection of emails,3921,No sign found,,0.6154
+openintro,email_test,Data frame representing information about a collection of emails,1252,No sign found,,0.4835
+openintro,epa2012,Vehicle info from the EPA for 2012,1129,No sign found,,0.9779
+openintro,epa2021,Vehicle info from the EPA for 2021,1108,No sign found,,0.9281
+openintro,evals,Professor evaluations and beauty,463,No sign found,,0.7143
+openintro,fastfood,Nutrition in fast food,515,No sign found,,0.9238
+openintro,gdp_countries,GDP Countries Data.,654,No sign found,,1.0
+openintro,get_it_dunn_run,"Get it Dunn Run, Race Times",978,No sign found,,0.5
+openintro,gss2010,2010 General Social Survey,2044,No sign found,,0.4
+openintro,hfi,Human Freedom Index,1458,No sign found,,0.9482
+openintro,labor_market_discrimination,Are Emily and Greg More Employable Than Lakisha and Jamal?,4870,No sign found,Endless decimals,0.4706
+openintro,LAhomes,LAhomes,1594,No sign found,,1.0
+openintro,lecture_learning,Lecture Delivery Method and Learning Outcomes,552,No sign found,,0.1786
+openintro,lego_population,"Population of Lego Sets for Sale between Jan. 1, 2018 and Sept. 11, 2020.",1304,No sign found,,0.7143
+openintro,loans_full_schema,Loan data from Lending Club,10000,No sign found,,0.4487
+openintro,mlb_players_18,Batter Statistics for 2018 Major League Baseball (MLB) Season,1270,No sign found,,1.0
+openintro,mlb_teams,Major League Baseball Teams Data.,2784,No sign found,,0.8452
+openintro,mlbbat10,Major League Baseball Player Hitting Statistics for 2010,1199,No sign found,,1.0
+openintro,mn_police_use_of_force,Minneapolis police use of force data.,12925,No sign found,,0.8
+openintro,ncbirths,"North Carolina births, 1000 cases",1000,No sign found,,0.3718
+openintro,nycflights,Flights data,32735,No sign found,,0.5606
+openintro,pew_energy_2018,Pew Survey on Energy Sources in 2018,2541,Look closer,Nothing is related,0.0
+openintro,piracy,Piracy and PIPA/SOPA,534,No sign found,,0.4667
+openintro,pm25_2011_durham,"Air quality for Durham, NC",449,No sign found,,0.4667
+openintro,reddit_finance,Reddit Survey on Financial Independence.,1998,No sign found,,0.4682
+openintro,resume,Which resume attributes drive job callbacks?,4870,No sign found,,0.5014
+openintro,satgpa,SAT and GPA data,1000,No sign found,,0.8667
+openintro,smoking,UK Smoking Data,1691,No sign found,,0.5556
+openintro,sp500_1950_2018,Daily observations for the S&P 500,17346,No sign found,,1.0
+openintro,ucla_f18,UCLA courses in Fall 2018,3950,No sign found,,0.5
+openintro,us_temperature,US temperatures in 1950 and 2022,18759,No sign found,,0.6667
+openintro,yrbss,Youth Risk Behavior Surveillance System (YRBSS),13583,No sign found,,0.5
+ordinal,soup,Discrimination study of packet soup,1847,No sign found,,0.5
+palmerpenguins,penguins,"Size measurements for adult foraging penguins near Palmer Station, Antarctica",344,No sign found,,0.6786
+pharmaverseadam,adab,Anti-Drug Antibody Analysis Dataset,6430,No sign found,,0.581
+pharmaverseadam,adae,Adverse Events Analysis,1191,No sign found,,0.6688
+pharmaverseadam,adbcva_ophtha,Best Corrected Visual Acuity Analysis,7672,No sign found,,0.4561
+pharmaverseadam,adcm,Concomitant Medications Analysis,7510,No sign found,,0.692
+pharmaverseadam,adcoeq_metabolic,Questionnaires Analysis for Metabolic,1110,No sign found,,0.6908
+pharmaverseadam,adeg,Electrocardiogram Tests Analysis,78756,No sign found,,0.3934
+pharmaverseadam,adex,Exposure Analysis,6315,No sign found,,0.5857
+pharmaverseadam,adface_vaccine,Findings About Clinical Events Analysis,371,No sign found,Equal groups,0.4335
+pharmaverseadam,adlb,Laboratory Analysis,83652,No sign found,,0.4137
+pharmaverseadam,adlb_metabolic,Laboratory Analysis for Metabolic,371,No sign found,,0.508
+pharmaverseadam,admh,Medical History Analysis,1818,No sign found,,0.7029
+pharmaverseadam,adoe_ophtha,Exam Analysis for Ophthalmology,19136,No sign found,,0.4536
+pharmaverseadam,adpc,Pharmacokinetic Concentrations,4479,No sign found,,0.4504
+pharmaverseadam,adpp,Pharmacokinetic Parameters,2688,No sign found,,0.4803
+pharmaverseadam,adppk,Population Pharmacokinetic,3522,No sign found,,0.4614
+pharmaverseadam,adrs_onco,Tumor Response Analysis,3694,No sign found,,0.6842
+pharmaverseadam,adsl,Subject Level Analysis,306,No sign found,,0.2932
+pharmaverseadam,adtte_onco,Time to Event Analysis for Oncology,512,No sign found,,0.36
+pharmaverseadam,advfq_ophtha,Visual Function Questionnaire Analysis,28798,No sign found,,0.5556
+pharmaverseadam,advs,Vital Signs Analysis,65032,No sign found,,0.4114
+pharmaverseadam,advs_metabolic,Vital Signs Analysis for Metabolic,760,No sign found,,0.8919
+pharmaverseadam,advs_peds,Vital Signs Analysis for Pediatrics,546,No sign found,,0.9238
+pharmaversesdtm,ae,Adverse Events,1191,No sign found,,0.4286
+pharmaversesdtm,ae_ophtha,Adverse Events for Ophthalmology,1191,No sign found,,0.4286
+pharmaversesdtm,cm,Concomitant Medication,7510,No sign found,,0.5714
+pharmaversesdtm,dm,Demography,306,No sign found,,0.1778
+pharmaversesdtm,ds,Disposition,850,No sign found,,1.0
+pharmaversesdtm,eg,Electrocardiogram,26717,No sign found,,0.3974
+pharmaversesdtm,ex,Exposure,591,No sign found,,1.0
+pharmaversesdtm,ex_ophtha,Exposure for Ophthalmology,591,No sign found,,0.7778
+pharmaversesdtm,face_vaccine,Findings About Clinical Events for Vaccine,307,No sign found,Equal groups,0.4253
+pharmaversesdtm,is_ada,Immunogenicity Specimen Assessments for ADA,691,No sign found,,0.619
+pharmaversesdtm,lb,Laboratory Measurements,59580,No sign found,,0.5455
+pharmaversesdtm,lb_metabolic,Laboratory Measurements Dataset-metabolic,309,No sign found,,0.549
+pharmaversesdtm,mh,Medical History,1818,No sign found,,0.5
+pharmaversesdtm,oe_ophtha,Ophthalmic Examinations for Ophthalmology,19180,No sign found,,0.5808
+pharmaversesdtm,pc,Pharmacokinetic Concentrations,4572,No sign found,,1.0
+pharmaversesdtm,pp,Pharmacokinetic Parameters,2688,No sign found,,1.0
+pharmaversesdtm,qs_metabolic,Questionnaire Dataset-metabolic,966,No sign found,,0.7619
+pharmaversesdtm,qs_ophtha,Questionnaire for Ophthalmology,348,No sign found,,0.75
+pharmaversesdtm,rs_onco,Disease Response for Oncology,5808,No sign found,,0.6818
+pharmaversesdtm,rs_onco_irecist,Disease Response (iRECIST) for Oncology,376,No sign found,,0.7143
+pharmaversesdtm,tr_onco,Tumor Results for Oncology,55995,No sign found,,0.4651
+pharmaversesdtm,tr_onco_recist,Tumor Results (RECIST 1.1) for Oncology,546,No sign found,,0.6038
+pharmaversesdtm,tu_onco,Tumor Identification for Oncology,7734,No sign found,,0.6296
+pharmaversesdtm,vs,Vital Signs,29643,No sign found,,0.5667
+pharmaversesdtm,vs_metabolic,Vital signs Dataset-metabolic,719,No sign found,,0.3333
+plm,Cigar,Cigarette Consumption,1380,No sign found,,0.7222
+plm,Crime,Crime in North Carolina,630,No sign found,,0.6852
+plm,EmplUK,Employment and Wages in the United Kingdom,1031,No sign found,,0.8095
+plm,Gasoline,Gasoline Consumption,342,No sign found,Endless decimals,1.0
+plm,Hedonic,Hedonic Prices of Census Tracts in the Boston Area,506,No sign found,,0.8857
+plm,LaborSupply,Wages and Hours Worked,5320,No sign found,,0.5714
+plm,Males,Wages and Education of Young Males,4360,No sign found,,0.6061
+plm,Parity,Purchasing Power Parity and other parity relationships,1768,No sign found,,1.0
+plm,Produc,US States Production,816,No sign found,,0.8056
+plm,RiceFarms,Production of Rice in Indonesia,1026,No sign found,,0.8947
+plm,Snmesp,Employment and Wages in Spain,5904,No sign found,,0.8214
+plm,SumHes,"The Penn World Table, v. 5",3250,No sign found,,0.7333
+plm,Wages,Panel Data of Individual Wages,4165,No sign found,,0.8182
+plyr,baseball,Yearly batting records for all major league baseball players,21699,No sign found,,0.9474
+pscl,bioChemists,article production by graduate students in biochemistry Ph.D. programs,915,No sign found,,0.3333
+pscl,politicalInformation,Interviewer ratings of respondent levels of political information,1807,No sign found,,0.5357
+pscl,UKHouseOfCommons,1992 United Kingdom electoral returns,521,No sign found,,1.0
+pscl,vote92,Reports of voting in the 1992 U.S. Presidential election.,909,No sign found,Copied rows,0.8889
+psych,bfi,25 Personality items representing 5 factors,2800,No sign found,,0.9138
+psych,sat.act,"3 Measures of ability: SATV, SATQ, ACT",700,No sign found,,0.4
+quantreg,uis,UIS Drug Treatment study data,575,No sign found,,0.5074
+quartets,causal_quartet,Causal Quartet Data,400,No sign found,Endless decimals,0.8333
+quartets,causal_quartet_time,Time-varying Causal Quartet Data,400,No sign found,Endless decimals,0.9524
+quartets,rashomon_quartet,Rashomon Quartet Data,2000,No sign found,Endless decimals,0.6
+ratdat,complete,Complete survey data.,35549,No sign found,,0.5152
+ratdat,complete_old,Complete survey data from 1977 to 1989.,16878,No sign found,,0.5152
+ratdat,surveys,Survey data.,35549,No sign found,,0.5714
+reshape2,french_fries,Sensory data from a french fries experiment.,696,No sign found,Equal groups,0.4444
+robustbase,ambientNOxCH,Daily Means of NOx (mono-nitrogen oxides) in air,366,No sign found,Endless decimals,0.9744
+robustbase,radarImage,Satellite Radar Image Data from near Munich,1573,No sign found,,0.8
+rpart,solder,Soldering of Components on Printed-Circuit Boards,900,No sign found,Equal groups,0.3333
+sampleSelection,Mroz87,U.S. Women's Labor Force Participation,753,No sign found,,0.5152
+sampleSelection,nlswork,National Longitudinal Survey of Young Working Women,28534,No sign found,,0.5905
+sampleSelection,RandHIE,RAND Health Insurance Experiment,20190,No sign found,,0.6351
+sampleSelection,Smoke,Survey Responses on Smoking Behaviour,807,No sign found,,0.381
+sandwich,InstInnovation,Innovation and Institutional Ownership,6208,No sign found,Endless decimals,0.7681
+sem,HS.data,Holizinger and Swineford's Data,301,No sign found,Equal groups,0.3621
+Stat2Data,AHCAvote2017,Congressional Votes on American Health Care Act (in 2017),430,No sign found,Equal groups,0.8214
+Stat2Data,Airlines,Ontime Records for Two Airlines at Two Airports,10333,No sign found,,0.8
+Stat2Data,Diamonds,Characteristics of a Sample of Diamonds,351,No sign found,,0.6
+Stat2Data,Diamonds2,Characteristics of a Subset of the Diamond Sample,307,No sign found,,0.6667
+Stat2Data,Fertility,Fertility Data for Women Having Trouble Getting Pregnant,333,No sign found,,0.7556
+Stat2Data,FlightResponse,Response of Migratory Geese to Helicopter Overflights,464,No sign found,,0.7333
+Stat2Data,Goldenrod,Goldenrod Galls,1055,No sign found,,0.3611
+Stat2Data,GrinnellHouses,"House Sales in Grinnell, Iowa",929,No sign found,,0.5495
+Stat2Data,Gunnels,Are Gunnels Present at Shoreline?,1592,No sign found,,0.8222
+Stat2Data,Hawks,Measurements on Three Hawk Species,908,No sign found,,0.7949
+Stat2Data,InsuranceVote,Congressional Votes on a Health Insurance Bill,435,No sign found,,0.8571
+Stat2Data,Kershaw,Kershaw Pitch Data,3402,No sign found,,0.4
+Stat2Data,Marathon,Daily Training for a Marathon Runner,1127,No sign found,,1.0
+Stat2Data,MathPlacement,Math Placement Exam Results,2696,No sign found,,0.8727
+Stat2Data,MetabolicRate,Metabolic Rate of Caterpillars,305,No sign found,Endless decimals,0.7143
+Stat2Data,NCbirths,North Carolina Birth Records,1450,No sign found,,0.5714
+Stat2Data,Pines,Measurements of Pine Tree Seedlings,1000,No sign found,,0.5048
+Stat2Data,SuicideChina,"Suicide Attempts in Shandong, China",2571,No sign found,,0.7111
+Stat2Data,Titanic,Passengers on the Titanic,1313,No sign found,,0.7
+Stat2Data,Whickham2,Whickham Health Study,1314,No sign found,,1.0
+Stat2Data,WordsWithFriends,Words with Friends Scores,444,No sign found,Equal groups,0.0727
+Stat2Data,YouthRisk,Annual survey of health-risk youth behaviors,13387,No sign found,,0.9333
+Stat2Data,YouthRisk2007,Riding with a Driver Who Has Been Drinking,13387,No sign found,,0.9333
+Stat2Data,YouthRisk2009,Youth Risk Survey,500,No sign found,,0.5333
+stevedata,anes_partytherms,"Major Party (Democrat, Republican) Thermometer Index Data (1978-2012)",33830,No sign found,,0.6176
+stevedata,anes_prochoice,"Abortion Attitudes (ANES, 2012)",5914,No sign found,Copied rows,0.9697
+stevedata,anes_vote84,"Simple Data for a Simple Model of Individual Voter Turnout (ANES, 1984)",2257,No sign found,,0.5714
+stevedata,Arca,"NYSE Arca Steel Index data, 2017–present",966,No sign found,,1.0
+stevedata,CFT15,Randomization Inference in the Regression Discontinuity Design: An Application to Party Advantages in the U.S. Senate,1390,No sign found,,0.75
+stevedata,chile88,Voting Intentions in the 1988 Chilean Plebiscite,2700,No sign found,,0.7143
+stevedata,china_peace,Drivers of China's Peace Engagement in Conflict-affected Countries,884,No sign found,,0.5
+stevedata,commodity_prices,Select World Bank Commodity Price Data (Monthly),756,No sign found,,1.0
+stevedata,Dee04,Are There Civics Returns to Education?,9227,No sign found,Copied rows,0.3214
+stevedata,eq_passengercars,"Export Quality Data for Passenger Cars, 1963-2014",60424,No sign found,,0.5
+stevedata,ESS10NO,Norwegian Attitudes toward European Integration (2021-2022),1411,No sign found,Endless decimals,0.5294
+stevedata,ESS9GB,British Attitudes Toward Immigration (2018-19),1905,No sign found,,0.6182
+stevedata,ESSBE5,"Trust in the Police in Belgium (European Social Survey, Round 5)",1704,No sign found,,0.6
+stevedata,eu_ua_fta24,A Roll Call Vote on Extending Temporary Trade Liberalization Measures Applicable to Ukrainian products under the EU/Euratom/Ukraine Association Agreement,705,No sign found,,1.0
+stevedata,fakeAPI,Hypothetical (Fake) Data on Academic Performance,10000,No sign found,Endless decimals,0.3333
+stevedata,fakeHappiness,Fake Data on Happiness,1000,No sign found,Endless decimals,0.3214
+stevedata,fakeTSCS,Fake Data for a Time-Series Cross-Section,2500,No sign found,Endless decimals,0.3929
+stevedata,gas_demand,"Gasoline Demand in the OECD, 1960-1978",342,No sign found,Endless decimals,1.0
+stevedata,gss_abortion,Abortion Opinions in the General Social Survey,64814,No sign found,,0.5524
+stevedata,gss_spending,Attitudes Toward National Spending in the General Social Survey (2018),2348,No sign found,,0.7977
+stevedata,gss_wages,The Gender Pay Gap in the General Social Survey,61697,No sign found,,0.8182
+stevedata,mm_nhis,Data from the 2009 National Health Interview Survey (NHIS),18790,No sign found,,0.5111
+stevedata,mmb_war,Mutual Military Build-Ups and War,2324,No sign found,,0.9167
+stevedata,nesarc_drinkspd,"The Usual Daily Drinking Habits of Americans (NESARC, 2001-2)",43093,No sign found,,0.7143
+stevedata,PPGE,Partisan Politics in the Global Economy,1020,No sign found,Endless decimals,1.0
+stevedata,pwt_sample,"Penn World Table (10.0) Macroeconomic Data for Select Countries, 1950-2019",1540,No sign found,Endless decimals,1.0
+stevedata,rok_unga,The Correlates of Dyadic Voting Similiarities in the UN General Assembly for South Korea,6095,No sign found,Endless decimals,0.8381
+stevedata,TV16,The Individual Correlates of the Trump Vote in 2016,64600,No sign found,Endless decimals,0.7661
+stevedata,USFAHR,U.S. Foreign Aid and Human Rights in Assorted Years,1654,No sign found,,0.9559
+stevedata,voteincome,Sample Turnout and Demographic Data from the 2000 Current Population Survey,1500,No sign found,,0.6
+stevedata,wvs_justifbribe,Attitudes about the Justifiability of Bribe-Taking in the World Values Survey,348532,No sign found,,0.6667
+stevedata,wvs_usa_abortion,"Attitudes on the Justifiability of Abortion in the United States (World Values Survey, 1982-2011)",10387,No sign found,,0.5619
+survival,diabetic,Ddiabetic retinopathy,394,No sign found,,0.1786
+survival,flchain,Assay of serum free light chain for 7874 subjects.,7874,No sign found,,0.7778
+survival,nwtco,Data from the National Wilm's Tumor Study,4028,No sign found,,0.5357
+survival,pbc,Mayo Clinic Primary Biliary Cholangitis Data,418,No sign found,,0.4575
+survival,retinopathy,Diabetic Retinopathy,394,No sign found,Equal groups,0.1389
+survival,rhDNase,rhDNASE data set,767,No sign found,,0.1667
+survival,solder,Data from a soldering experiment,900,No sign found,Equal groups,0.3333
+survival,transplant,Liver transplant waiting list,815,No sign found,,0.3333
+texmex,liver,Liver related laboratory data,606,No sign found,,0.3056
+texmex,summer,"Air pollution data, separately for summer and winter months",578,No sign found,,0.9
+texmex,winter,"Air pollution data, separately for summer and winter months",532,No sign found,,1.0
+tidyr,billboard,Song rankings for Billboard top 100 in the year 2000,317,No sign found,,0.989
+tidyr,cms_patient_experience,Data from the Centers for Medicare & Medicaid Services,500,No sign found,,0.8333
+tidyr,world_bank_pop,Population data from the World Bank,1064,No sign found,,1.0
+timeSeriesDataSets,economics_df_ts,US Economic Time Series.,574,No sign found,,1.0
+tsibbledata,gafa_stock,GAFA stock prices,5032,No sign found,,1.0
+tsibbledata,global_economy,Global economic indicators,15150,No sign found,Endless decimals,0.8667
+tsibbledata,nyc_bikes,NYC Citi Bike trips,4268,No sign found,Endless decimals,0.7556
+tsibbledata,PBS,Monthly Medicare Australia prescription data,67596,No sign found,,1.0
+usdatasets,acs12_tbl_df,American Community Survey 2012,2000,No sign found,,0.4545
+usdatasets,airports_tbl_df,Airport metadata - U.S. Airports Information,1458,No sign found,,1.0
+usdatasets,ames_tbl_df,"Housing prices in Ames, Iowa",2930,No sign found,,0.8074
+usdatasets,births14_tbl_df,US Births 2014,1000,No sign found,,0.2821
+usdatasets,Boston_df,Housing Values in Suburbs of Boston,506,No sign found,,0.8681
+usdatasets,census_tbl_df,Random sample of 2000 U.S. Census Data,500,No sign found,,0.6
+usdatasets,cle_sac_tbl_df,Cleveland and Sacramento Demographic and Income Data (2000),500,No sign found,Equal groups,0.4762
+usdatasets,county_tbl_df,United States Counties,3142,No sign found,,0.8333
+usdatasets,homicides15_tbl_df,Homicides in nine cities in 2015,1922,No sign found,,1.0
+usdatasets,houserace10_tbl_df,Election results for the 2010 U.S. House of Represenatives races,435,No sign found,,0.6
+usdatasets,mlb_players_18_tbl_df,Batter Statistics for 2018 Major League Baseball (MLB) Season,1270,No sign found,,1.0
+usdatasets,mn_police_use_of_force_df,Minneapolis police use of force data.,12925,No sign found,,0.8
+usdatasets,ncbirths_tbl_df,"North Carolina births, 1000 cases",1000,No sign found,,0.3718
+usdatasets,nycvehiclethefts_tbl_df,Thefts of motor vehicles 2014 to 2017,35746,No sign found,,0.8333
+usdatasets,piracy_tbl_df,Piracy and PIPA/SOPA,534,No sign found,,0.4667
+usdatasets,sp500_1950_2018_tbl_df,Daily observations for the S&P 500 - Historical Data (1950-2018),17346,No sign found,,1.0
+usdatasets,us_temp_tbl_df,US Temperature Data,10118,No sign found,,0.6667
+validate,samplonomy,Economic data on Samplonia,1199,No sign found,,0.5
+vcd,Baseball,Baseball Data,322,No sign found,Equal groups,0.538
+vcd,Bundesliga,Ergebnisse der Fussball-Bundesliga,14018,No sign found,,0.3333
+vcd,Suicide,Suicide Rates in Germany,306,No sign found,,0.4667
+vcdExtra,AirCrash,Air Crash Data,439,No sign found,,0.3333
+vcdExtra,Cormorants,Advertising Behavior by Males Cormorants,343,No sign found,,0.2857
+vcdExtra,PhdPubs,Publications of PhD Candidates,915,No sign found,,0.3333
+vcdExtra,Titanicp,Passengers on the Titanic,1309,No sign found,,0.8
+wooldridge,affairs,affairs,601,No sign found,,0.3137
+wooldridge,airfare,airfare,4596,No sign found,Endless decimals,0.5604
+wooldridge,alcohol,alcohol,9822,No sign found,,0.2898
+wooldridge,apple,apple,660,No sign found,,0.2571
+wooldridge,attend,attend,680,No sign found,,0.5818
+wooldridge,beauty,beauty,1260,No sign found,,0.4118
+wooldridge,benefits,benefits,1848,No sign found,Endless decimals,0.9333
+wooldridge,big9salary,big9salary,786,No sign found,,0.4539
+wooldridge,bwght,bwght,1388,No sign found,,0.3788
+wooldridge,bwght2,bwght2,1832,No sign found,,0.342
+wooldridge,card,card,3010,No sign found,,0.6326
+wooldridge,catholic,catholic,7430,No sign found,,0.6212
+wooldridge,cement,cement,312,No sign found,,0.3175
+wooldridge,census2000,census2000,29501,No sign found,,0.8
+wooldridge,charity,charity,4268,No sign found,Copied rows,0.8929
+wooldridge,countymurders,countymurders,37349,No sign found,,0.7868
+wooldridge,cps78_85,cps78_85,1084,No sign found,,0.4857
+wooldridge,cps91,cps91,5634,No sign found,,0.6204
+wooldridge,crime1,crime1,2725,No sign found,,0.5606
+wooldridge,crime4,crime4,630,No sign found,Endless decimals,0.5647
+wooldridge,discrim,discrim,410,No sign found,Endless decimals,0.4865
+wooldridge,driving,driving,1200,No sign found,,0.6115
+wooldridge,econmath,econmath,856,No sign found,,0.3088
+wooldridge,elem94_95,elem94_95,1848,No sign found,,0.9091
+wooldridge,engin,engin,403,No sign found,,0.75
+wooldridge,expendshares,expendshares,1519,No sign found,,0.8077
+wooldridge,fertil1,fertil1,1129,No sign found,,0.3143
+wooldridge,fertil2,fertil2,4361,No sign found,,0.5494
+wooldridge,fringe,fringe,616,No sign found,,0.5619
+wooldridge,gpa2,gpa2,4137,No sign found,,0.5909
+wooldridge,gpa3,gpa3,732,No sign found,,0.3613
+wooldridge,happiness,happiness,17137,No sign found,,0.254
+wooldridge,hprice2,hprice2,506,No sign found,Endless decimals,1.0
+wooldridge,hprice3,hprice3,321,No sign found,,0.8947
+wooldridge,htv,htv,1230,No sign found,,0.5494
+wooldridge,injury,injury,7150,No sign found,,0.5103
+wooldridge,jtrain,jtrain,471,No sign found,,0.4167
+wooldridge,jtrain2,jtrain2,445,No sign found,,0.2807
+wooldridge,jtrain3,jtrain3,2675,No sign found,,0.8529
+wooldridge,jtrain98,jtrain98,1130,No sign found,,0.6889
+wooldridge,k401k,k401k,1534,No sign found,,0.9643
+wooldridge,k401ksubs,k401ksubs,9275,No sign found,,0.9818
+wooldridge,kielmc,kielmc,321,No sign found,,0.9133
+wooldridge,labsup,labsup,31857,No sign found,,0.4053
+wooldridge,loanapp,loanapp,1989,No sign found,,0.4821
+wooldridge,mathpnl,mathpnl,3850,No sign found,,0.7286
+wooldridge,meap00_01,meap00_01,1692,No sign found,Endless decimals,0.9286
+wooldridge,meap01,meap01,1823,No sign found,Endless decimals,1.0
+wooldridge,meap93,meap93,408,No sign found,,0.4505
+wooldridge,minwage,minwage,612,No sign found,,1.0
+wooldridge,mlb1,mlb1,353,No sign found,,0.3975
+wooldridge,mroz,mroz,753,No sign found,,0.4934
+wooldridge,ncaa_rpi,ncaa_rpi,336,No sign found,,0.5128
+wooldridge,nyse,nyse,691,No sign found,Endless decimals,0.5714
+wooldridge,pntsprd,pntsprd,553,No sign found,,0.3182
+wooldridge,prison,prison,714,No sign found,Endless decimals,0.4372
+wooldridge,recid,recid,1445,No sign found,,0.5294
+wooldridge,school93_98,school93_98,10668,No sign found,,0.6933
+wooldridge,sleep75,sleep75,706,No sign found,,0.2915
+wooldridge,smoke,smoke,807,No sign found,,0.3556
+wooldridge,twoyear,twoyear,6763,No sign found,,0.3983
+wooldridge,volat,volat,558,No sign found,Endless decimals,0.5441
+wooldridge,voucher,voucher,990,No sign found,,0.7426
+wooldridge,wage1,wage1,526,No sign found,,0.3188
+wooldridge,wage2,wage2,935,No sign found,,0.4779
+wooldridge,wagepan,wagepan,4360,No sign found,,0.3118
