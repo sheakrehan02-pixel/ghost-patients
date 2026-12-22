@@ -4,6 +4,10 @@ Checks a table of patients for signs that it was made by a random number generat
 
 Popular "patient" datasets on Kaggle get used in medical papers. In 2026, [Gibson, White and Barnett](https://doi.org/10.1186/s12916-026-04981-y) traced two of doubtful origin into 125 published prediction models. Finding that took people reading papers. This tool looks at the numbers themselves, takes seconds, and needs no trusted copy to compare with.
 
+**In a browser:** open `docs/index.html` and choose a CSV file. Nothing is uploaded. The page has no server.
+
+**In a terminal:**
+
 ```
 pip install -r requirements.txt
 python -m ghost_patients patients.csv
@@ -29,6 +33,8 @@ Bodies are connected. Older people have higher blood pressure, and heavier peopl
 | Most measurements carry six or more decimals | Note only |
 | 30% or more of rows are copies | Note only |
 
+A table with fewer than six comparable column pairs gets "Not enough columns to tell".
+
 "Looks generated" needs the first sign and one more. A strong sign alone gives "Look closer".
 
 ## How well it works
@@ -38,6 +44,8 @@ Bodies are connected. Older people have higher blood pressure, and heavier peopl
 **It only catches careless fakes.** It flagged all four of the Kaggle health tables here whose columns were filled separately. It missed all 12 tables in the same R collection that are labelled simulated or fake, because their authors built the links in on purpose. It also misses the stroke dataset questioned in the paper above.
 
 So "No sign found" is not a certificate. Details and every miss are in [benchmark/RESULTS.md](benchmark/RESULTS.md).
+
+The browser version repeats the same checks in JavaScript but picks its own random sample of files over 2,000 rows. It gave a different verdict on 2 of the 858 tables in this collection, both of them "Look closer" instead of "No sign found".
 
 ## What to do with a result
 

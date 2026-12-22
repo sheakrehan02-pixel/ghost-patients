@@ -64,3 +64,9 @@ def test_a_careful_fake_gets_through():
     copy = real.sample(len(real), replace=True, random_state=1).reset_index(drop=True)
     copy["SystolicBP"] += r.normal(0, 2, len(copy)).round()
     assert verdict(inspect(copy), len(copy)) == "No sign found"
+
+
+def test_a_table_with_too_few_columns_gets_no_all_clear():
+    rng = np.random.default_rng(3)
+    table = pd.DataFrame({"age": rng.normal(50, 9, 500).round(1), "bmi": rng.normal(26, 4, 500).round(1)})
+    assert verdict(inspect(table), len(table)) == "Not enough columns to tell"

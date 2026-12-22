@@ -54,6 +54,8 @@ def verdict(findings: list[Finding], rows: int) -> str:
         return "Looks generated"
     if signs & STRONG:
         return "Look closer"
+    if not any(f.check == "Nothing is related" for f in findings):
+        return "Not enough columns to tell"
     return "No sign found"
 
 
