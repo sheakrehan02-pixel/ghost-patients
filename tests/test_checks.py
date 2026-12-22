@@ -3,6 +3,7 @@ import pandas as pd
 import pytest
 
 from ghost_patients import inspect, text_report, verdict
+from ghost_patients.checks import blended_rows
 
 
 def random_patients(n=1500, seed=1):
@@ -70,3 +71,55 @@ def test_a_table_with_too_few_columns_gets_no_all_clear():
     rng = np.random.default_rng(3)
     table = pd.DataFrame({"age": rng.normal(50, 9, 500).round(1), "bmi": rng.normal(26, 4, 500).round(1)})
     assert verdict(inspect(table), len(table)) == "Not enough columns to tell"
+
+
+def decimal_patients(n=600, seed=5):
+    """Real-looking people with lab values stored to three decimals."""
+    r = np.random.default_rng(seed)
+    age = np.clip(r.normal(55, 13, n), 20, 95).round()
+    return pd.DataFrame({"Age": age, "BMI": r.normal(27, 4, n).round(1), "Glucose": (70 + .6 * age + r.normal(0, 20, n)).round(),
+                         "Creatinine": r.lognormal(0, .3, n).round(3), "Albumin": r.normal(3.6, .4, n).round(3),
+                         "Bilirubin": r.lognormal(0, .8, n).round(3)})
+
+
+def pad(table, invented, chop=(), seed=9):
+    """Padding the way SMOTE does it: stop part of the way between two rows, the same part in every column."""
+    r = np.random.default_rng(seed)
+    x = table.to_numpy(float)
+    a, b = r.integers(0, len(x), invented), r.integers(0, len(x), invented)
+    new = pd.DataFrame(x[a] + r.random((invented, 1)) * (x[b] - x[a]), columns=table.columns)
+    for c in chop:
+        new[c] = np.floor(new[c])
+    return pd.concat([table, new], ignore_index=True)
+
+
+def test_padding_is_found_and_measured():
+    share, _, (row, one, two, part) = blended_rows(pad(decimal_patients(), 300), look=300)
+    assert share == pytest.approx(1 / 3, abs=.08)
+    assert row > 600 and 0 < part < 1
+
+
+def test_padding_is_found_when_whole_numbers_were_chopped():
+    assert blended_rows(pad(decimal_patients(), 300, chop=["Age", "Glucose"]), look=200)[0] > .2
+
+
+def test_honest_rows_are_not_called_blended():
+    assert blended_rows(decimal_patients(2000), look=300)[0] == 0
+
+
+def test_one_date_stored_four_ways_is_not_padding():
+    r = np.random.default_rng(2)
+    day = np.sort(r.random(900))
+    t = pd.DataFrame({f"date {k}": day + .5 * k * (r.random(900) > .7) for k in range(5)} | {"age": r.integers(18, 80, 900)})
+    assert blended_rows(t, look=200)[0] == 0
+
+
+def test_rounding_hides_padding():
+    """A known blind spot: with one decimal there is nothing left to measure."""
+    assert blended_rows(pad(decimal_patients(), 300).round(1), look=200)[0] < .05
+
+
+def test_verdict_names_the_padding():
+    table = pad(decimal_patients(), 300)
+    assert verdict(inspect(table), len(table)) == "Padded with invented rows"
+    assert "of the way from row" in text_report("x", table)

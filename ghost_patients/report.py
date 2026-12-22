@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pandas as pd
 
-from .checks import (MIN_ROWS, Finding, endless_decimals, even_groups, flat_measurements,
+from .checks import (MIN_ROWS, Finding, blended_rows, endless_decimals, even_groups, flat_measurements,
                      linked_pairs, prepare, repeated_rows)
 
 # Cut-offs were set by hand while looking at the real tables in benchmark/, so the
@@ -12,6 +12,7 @@ from .checks import (MIN_ROWS, Finding, endless_decimals, even_groups, flat_meas
 FEW_LINKS = 0.05
 HALF = 0.5
 MANY_COPIES = 0.30
+BLENDED = 0.05
 # Equal groups, long decimals and copied rows turn up in plenty of honest tables
 # (designed experiments, averages, surveys), so on their own they are only notes.
 STRONG = {"Nothing is related", "Flat measurements"}
@@ -43,6 +44,13 @@ def inspect(table: pd.DataFrame) -> list[Finding]:
     copies = repeated_rows(table)
     out.append(Finding("Copied rows", copies, len(table), copies >= MANY_COPIES,
                        f"{copies:.0%} of rows repeat an earlier row once ID columns are ignored."))
+    mixed, used, example = blended_rows(table)
+    if used >= 4 and mixed == mixed:
+        text = f"{mixed:.0%} of the rows tested sit exactly between two other rows."
+        if example:
+            row, one, two, part = example
+            text += f" Row {row:,} is {part:.0%} of the way from row {one:,} to row {two:,} in every number."
+        out.append(Finding("Blended rows", mixed, used, mixed >= BLENDED, text))
     return out
 
 
@@ -52,6 +60,8 @@ def verdict(findings: list[Finding], rows: int) -> str:
     signs = {f.check for f in findings if f.flagged}
     if "Nothing is related" in signs and len(signs) >= 2:
         return "Looks generated"
+    if "Blended rows" in signs:
+        return "Padded with invented rows"
     if signs & STRONG:
         return "Look closer"
     if not any(f.check == "Nothing is related" for f in findings):

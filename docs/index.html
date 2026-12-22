@@ -54,12 +54,12 @@ footer{margin-top:4.5rem;color:var(--soft);font-size:1rem;max-width:44rem}
   <div class="web"><h2>A popular Alzheimer’s table from Kaggle</h2><p>2,149 rows, called patients on its page</p><div id="fake"></div></div>
 </div>
 <div class="text">
-  <div><h2>How much to trust it</h2><table><tr><td>846 ordinary tables, most of them real</td><td>1 looks generated<br>5 look closer</td></tr><tr><td>4 Kaggle health tables whose columns look filled in separately</td><td>caught 4</td></tr><tr><td>12 simulations whose authors built the ties in on purpose</td><td>missed 12</td></tr></table>
-  <p style="margin-top:1rem">It rarely points at honest data, and it only catches careless fakes. “No sign found” is not a certificate. These counts come from the Python version. This page picks its own random sample of large files, and it disagreed on 2 of the 858 tables from that collection.</p></div>
+  <div><h2>How much to trust it</h2><table><tr><td>846 ordinary tables, most of them real</td><td>1 looks generated<br>6 look closer</td></tr><tr><td>4 Kaggle health tables whose columns look filled in separately</td><td>caught 4</td></tr><tr><td>15 copies of real tables padded with invented rows</td><td>caught 15</td></tr><tr><td>12 simulations whose authors built the ties in on purpose</td><td>missed 12</td></tr></table>
+  <p style="margin-top:1rem">It rarely points at honest data, and it only catches careless fakes. Padding is hard to see once the numbers are rounded. “No sign found” is not a certificate. These counts come from the Python version. This page picks its own random sample of large files, and it disagreed on 2 of the 858 tables from that collection.</p></div>
   <div><h2>What to do with a result</h2><p>Ask whoever posted the table where, when and by whom it was collected. A result here is a reason to ask. It is not proof that anyone did something wrong: many made-up tables are honest teaching material that somebody else later mistook for patients.</p>
   <p>It matters because models get built on these tables. In 2026, <a href="https://doi.org/10.1186/s12916-026-04981-y">researchers traced two doubtful Kaggle datasets</a> into 125 published prediction models.</p></div>
 </div>
-<footer>Red threads join columns that are related beyond chance (chi-square on binned values, 1% false discovery rate). The method, the tests and every mistake are in the project’s README and benchmark folder.</footer>
+<footer>Red threads join columns that are related beyond chance (chi-square on binned values, 1% false discovery rate). A row counts as invented when it sits on the straight line between two other rows in at least four columns, closer than luck allows. The method, the tests and every mistake are in the project’s README and benchmark folder.</footer>
 </div>
 <script src="check.js"></script><script src="examples.js"></script>
 <script>
@@ -79,13 +79,14 @@ for (const k of ['real', 'fake']) { const e = EXAMPLES[k]; $('#' + k).innerHTML 
 
 const SAY = {
   'Looks generated': 'Almost no columns are related, and there is at least one more sign. Real groups of people rarely look like this. A planned experiment can.',
+  'Padded with invented rows': 'Some rows were made by blending two others. It is a common way to pad a small group before training a model, and those rows are not people. Remove them before you count, test or publish anything.',
   'Look closer': 'One strong sign turned up. Find out how these rows were collected before you use them.',
   'No sign found': 'The columns are tied together the way real ones are. A careful fake would pass too, so still ask where the data came from.',
   'Not enough columns to tell': 'The main check needs more columns that can be compared. This table can’t pass or fail.',
   'Too few rows to tell': 'With fewer than 300 rows, chance looks too much like a pattern.' };
 function report(name, r) {
   const f = r.findings, L = r.web.pairs.filter(p => p.linked).map(p => [p.i, p.j, p.strength]), sure = r.verdict !== 'Too few rows to tell';
-  $('#out').innerHTML = `<div class="grid"><div><p class="file">${esc(name)}: ${r.rows.toLocaleString('en-US')} ${r.rows === 1 ? 'row' : 'rows'}, ${r.columns} columns</p><p class="verdict ${/generated|closer/.test(r.verdict) ? 'bad' : ''}">${r.verdict}</p><p>${SAY[r.verdict]}</p>${sure ? `<ul class="signs">${f.map(x => `<li><span class="m ${x.flagged ? 'y' : ''}">${x.flagged ? 'Sign' : 'Fine'}</span><span>${x.text}${x.flagged && x.columns ? `<small>${x.columns.slice(0, 12).map(esc).join(', ')}${x.columns.length > 12 ? ' and more' : ''}</small>` : ''}</span></li>`).join('')}</ul>` : ''}</div>
+  $('#out').innerHTML = `<div class="grid"><div><p class="file">${esc(name)}: ${r.rows.toLocaleString('en-US')} ${r.rows === 1 ? 'row' : 'rows'}, ${r.columns} columns</p><p class="verdict ${/generated|closer|invented/.test(r.verdict) ? 'bad' : ''}">${r.verdict}</p><p>${SAY[r.verdict]}</p>${sure ? `<ul class="signs">${f.map(x => `<li><span class="m ${x.flagged ? 'y' : ''}">${x.flagged ? 'Sign' : 'Fine'}</span><span>${x.text}${x.flagged && x.columns ? `<small>${x.columns.slice(0, 12).map(esc).join(', ')}${x.columns.length > 12 ? ' and more' : ''}</small>` : ''}</span></li>`).join('')}</ul>` : ''}</div>
   <div class="web">${r.web.names.length > 1 ? web(r.web.names, L, !calm).replaceAll('var(--wall)', 'var(--paper)') + `<p class="note">${r.web.pairs.length ? tied(r.web.share, r.web.pairs.length) : ''}</p>` : ''}<p>${r.used < r.columns ? `${r.columns - r.used} ${r.columns - r.used === 1 ? 'column was' : 'columns were'} left out: IDs, names, dates, long text, or more than 25 of one kind.` : ''}</p></div></div>`;
   $('#out').hidden = false; $('#out').scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
 }

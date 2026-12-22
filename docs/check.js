@@ -104,6 +104,44 @@ const Ghost = (() => {
   }
   const endless = measured => measured.filter(c => { const x = c.x.filter(v => !Number.isNaN(v)); return x.length && x.filter(v => Math.abs(v - Math.round(v * 1e5) / 1e5) > 1e-9).length / x.length > .9; }).map(c => c.name);
 
+  // Rows that sit exactly between two other rows: how SMOTE pads a small group. See blended_rows() in checks.py.
+  const SPACING = x => { x = Math.abs(x); return x < 1e-300 ? 0 : Math.pow(2, Math.floor(Math.log2(x)) - 52); };
+  function places(x) { for (let k = 0; k < 13; k++) { const m = 10 ** k; let ok = 0; for (const v of x) if (Math.abs(v - Math.round(v * m) / m) <= 4 * SPACING(v) + 1e-14) ok++; if (ok / x.length > .995) return k; } return 13; }
+  function corr(a, b) { const n = a.length; let ma = 0, mb = 0; for (let i = 0; i < n; i++) { ma += a[i]; mb += b[i]; } ma /= n; mb /= n; let ab = 0, aa = 0, bb = 0; for (let i = 0; i < n; i++) { const u = a[i] - ma, v = b[i] - mb; ab += u * v; aa += u * u; bb += v * v; } return Math.abs(ab / Math.sqrt(aa * bb)); }
+  function ranks(a) { const o = [...a.keys()].sort((i, j) => a[i] - a[j]), r = new Float64Array(a.length); for (let i = 0; i < o.length;) { let j = i; while (j + 1 < o.length && a[o[j + 1]] === a[o[i]]) j++; for (let k = i; k <= j; k++) r[o[k]] = (i + j) / 2; i = j + 1; } return r; }
+  function blended(t, look = 200, pool = 10000) {
+    const rnd = random(23), none = { share: NaN, used: 0 }; let ix = [...Array(t.rows).keys()];
+    if (t.rows > pool) { for (let i = 0; i < pool; i++) { const j = i + Math.floor(rnd() * (t.rows - i)); [ix[i], ix[j]] = [ix[j], ix[i]]; } ix = ix.slice(0, pool); }
+    let cols = [];
+    for (const c of t.columns) { const x = ix.map(i => c.cells[i] === null ? NaN : asNumber(c.cells[i])), good = x.filter(v => !Number.isNaN(v)), d = new Set(good).size; if (good.length < .95 * x.length || d < 3 || (d > .95 * good.length && good.every(Number.isInteger))) continue; cols.push({ x, d }); }
+    if (cols.length < 4) return none;
+    let rows = ix.map((_, i) => i).filter(i => cols.every(c => !Number.isNaN(c.x[i]))); const seen = new Set(); rows = rows.filter(i => { const k = cols.map(c => c.x[i]).join(); return !seen.has(k) && seen.add(k); });
+    const n = rows.length; if (n < 200) return none;
+    const kept = [];
+    for (const c of cols) { c.v = Float64Array.from(rows, i => c.x[i]); if (new Set(c.v).size < 2) continue; c.r = ranks(c.v); if (kept.every(k => corr(c.v, k.v) < .98 && corr(c.r, k.r) < .98)) kept.push(c); }
+    const m = kept.length; if (m < 4) return none;
+    for (const c of kept) { const mu = c.v.reduce((a, b) => a + b, 0) / n; c.sd = Math.sqrt(c.v.reduce((a, b) => a + (b - mu) ** 2, 0) / n); const k = places(c.v); c.lo = .5 * 10 ** -k / c.sd + 1e-13; c.hi = k === 0 ? 2 * c.lo : c.lo; c.z = c.v.map(v => v / c.sd); c.u = new Set(c.v).size; }
+    const [P, Q] = [...kept].sort((a, b) => b.u - a.u), test = Math.min(look, n), order = [...Array(n).keys()]; for (let i = 0; i < test; i++) { const j = i + Math.floor(rnd() * (n - i)); [order[i], order[j]] = [order[j], order[i]]; }
+    let hits = 0, example = null;
+    for (const r of order.slice(0, test)) {
+      const far = []; for (let i = 0; i < n; i++) { const a = P.z[i] - P.z[r], b = Q.z[i] - Q.z[r]; if (Math.abs(a) > P.lo && Math.abs(b) > Q.lo) far.push({ i, th: Math.atan2(b, a), tol: (P.hi + Q.hi) / Math.hypot(a, b) + 1e-12 }); }
+      far.sort((a, b) => a.th - b.th); const th = Float64Array.from(far, f => f.th), at = v => { let l = 0, h = th.length; while (l < h) { const k = (l + h) >> 1; if (th[k] < v) l = k + 1; else h = k; } return l; };
+      let tried = 0, found = false;
+      for (const f of far) {
+        if (f.th > 0 || found || tried > 200000) break;
+        for (let k = at(f.th + Math.PI - f.tol); k < th.length && th[k] <= f.th + Math.PI + f.tol; k++) {
+          if (++tried > 200000) break; const g = far[k].i; let low = -Infinity, high = Infinity, fits = true; const odds = new Map();
+          for (const c of kept) { const A = c.z[f.i] - c.z[r], B = c.z[g] - c.z[r], V = B - A;
+            if (Math.abs(V) > 1e-9) { const e1 = (-c.lo - A) / V, e2 = (c.hi - A) / V; low = Math.max(low, Math.min(e1, e2)); high = Math.min(high, Math.max(e1, e2)); if (low > high) { fits = false; break; } if (Math.abs(A) > c.lo && Math.abs(B) > c.lo) { const step = (V * c.sd).toFixed(6); if (!odds.has(step)) odds.set(step, Math.log10(Math.min(1, (c.lo + c.hi) / Math.abs(V)))); } }
+            else if (Math.abs(A) > c.hi) { fits = false; break; } }
+          if (!fits || high <= .02 || low >= .98 || odds.size < 4) continue;
+          const o = [...odds.values()]; if (o.reduce((a, b) => a + b, 0) - Math.min(...o) + 2 * Math.log10(n) < -9) { hits++; found = true; example ??= { row: ix[rows[r]] + 1, one: ix[rows[f.i]] + 1, two: ix[rows[g]] + 1, part: (Math.max(low, 0) + Math.min(high, 1)) / 2 }; break; }
+        }
+      }
+    }
+    return { share: hits / test, used: m, example };
+  }
+
   function inspect(t) {
     const { measured, groups } = prepare(t), web = links(measured, groups), nm = measured.length, ng = groups.length, f = [], pct = x => `${Math.round(x * 100)}%`;
     const enough = web.pairs.length >= 6;
@@ -112,10 +150,12 @@ const Ghost = (() => {
     const ev = even(groups); if (ng >= 3) f.push({ check: 'Equal groups', flagged: ev.length >= 3 && ev.length / ng >= HALF, text: `${ev.length} of ${ng} categories have the same number of people in every group.`, columns: ev });
     const lo = endless(measured); if (nm >= 3) f.push({ check: 'Endless decimals', flagged: lo.length >= 3 && lo.length / nm >= HALF, text: `${lo.length} of ${nm} measurements carry six or more decimals.`, columns: lo });
     const cp = copies(t); f.push({ check: 'Copied rows', flagged: cp >= MANY_COPIES, text: `${pct(cp)} of rows repeat an earlier row once ID columns are ignored.` });
+    const mix = t.rows < MIN_ROWS ? { share: NaN } : blended(t), num = x => x.toLocaleString('en-US');
+    if (!Number.isNaN(mix.share)) f.push({ check: 'Blended rows', flagged: mix.share >= .05, text: `${pct(mix.share)} of the rows tested sit exactly between two other rows.${mix.example ? ` Row ${num(mix.example.row)} is ${pct(mix.example.part)} of the way from row ${num(mix.example.one)} to row ${num(mix.example.two)} in every number.` : ''}` });
     const s = new Set(f.filter(x => x.flagged).map(x => x.check));
-    const verdict = t.rows < MIN_ROWS ? 'Too few rows to tell' : s.has('Nothing is related') && s.size >= 2 ? 'Looks generated' : s.has('Nothing is related') || s.has('Flat measurements') ? 'Look closer' : !enough ? 'Not enough columns to tell' : 'No sign found';
+    const verdict = t.rows < MIN_ROWS ? 'Too few rows to tell' : s.has('Nothing is related') && s.size >= 2 ? 'Looks generated' : s.has('Blended rows') ? 'Padded with invented rows' : s.has('Nothing is related') || s.has('Flat measurements') ? 'Look closer' : !enough ? 'Not enough columns to tell' : 'No sign found';
     return { rows: t.rows, columns: t.columns.length, verdict, findings: f, web, used: nm + ng };
   }
-  return { parse, inspect, chiTail, flatChance, random };
+  return { parse, inspect, blended, chiTail, flatChance, random };
 })();
 if (typeof module !== 'undefined') module.exports = Ghost;

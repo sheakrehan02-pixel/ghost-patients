@@ -500,7 +500,7 @@ modeldata,Sacramento,Sacramento CA home prices,932,No sign found,,0.9048
 modeldata,stackoverflow,Annual Stack Overflow Developer Survey Data,5594,No sign found,,0.281
 modeldata,taxi,Chicago taxi data set,10000,No sign found,,0.4286
 modeldata,wa_churn,Watson churn data,7043,No sign found,,0.8158
-mosaicData,Birthdays,US Births in 1969 - 1988,372864,No sign found,,0.1
+mosaicData,Birthdays,US Births in 1969 - 1988,372864,Look closer,Nothing is related,0.0
 mosaicData,Births,US Births,7305,Look closer,Flat measurements; Equal groups,0.381
 mosaicData,Births2015,US Births,365,No sign found,Equal groups,0.4
 mosaicData,Births78,US Births,365,No sign found,Equal groups,0.4
