@@ -58,7 +58,7 @@ This matters most when padding happens before the data is split for testing. The
 
 So "No sign found" is not a certificate. Details and every miss are in [benchmark/RESULTS.md](benchmark/RESULTS.md).
 
-The browser version repeats the same checks in JavaScript but picks its own random sample of files over 2,000 rows. It gave a different verdict on 2 of the 858 tables in this collection, both of them "Look closer" instead of "No sign found".
+The browser version repeats the same checks in JavaScript but picks its own random sample of files over 2,000 rows. It gave a different verdict on 1 of the 858 tables in this collection: "Look closer" instead of "No sign found" for a table of German football results.
 
 ## Prior work
 
