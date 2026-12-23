@@ -62,6 +62,8 @@ The browser version repeats the same checks in JavaScript but picks its own rand
 
 ## Prior work
 
+The Alzheimer's file in the example isn't a new catch. Its own Kaggle page says it's synthetic, and [Chaudhari and colleagues](https://doi.org/10.62441/actainnovations.vi.2024) audited it in 2026. They pointed out the flat columns, plus 186 people whose lower blood pressure number is as high as the upper one or higher.
+
 Ganev and colleagues showed that SMOTE rows can be told apart by their geometry ([SMOTE and Mirrors](https://arxiv.org/abs/2510.15083), ICLR 2026), as a privacy attack. This tool uses the same fact for a different job: checking one unknown file, including files whose whole-number columns were chopped. The R package [integrity](https://cran.r-project.org/package=integrity) checks clinical trial data.
 
 ## What to do with a result
